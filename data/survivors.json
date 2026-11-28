@@ -94,6 +94,16 @@
       "bytes": 124,
       "end": "2026-11-27T11:57:58",
       "start": "2026-11-27T11:57:58"
+    },
+    "DayZServer_X1_x64_2026-11-27_12-35-47.ADM": {
+      "bytes": 124,
+      "end": "2026-11-27T12:35:47",
+      "start": "2026-11-27T12:35:47"
+    },
+    "DayZServer_X1_x64_2026-11-27_12-37-57.ADM": {
+      "bytes": 604,
+      "end": "2026-11-27T23:16:05",
+      "start": "2026-11-27T12:37:57"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -111,6 +121,20 @@
       "name": "WotEvaMan5248",
       "resets": [],
       "since": "2026-11-22T17:06:30"
+    },
+    "784E0944FFA10F20555F932723006D7924930337": {
+      "alive_seconds": 12,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        6069.5,
+        13539.9,
+        277.3
+      ],
+      "last_seen": "2026-11-27T23:16:05",
+      "name": "FIDDYBUCKS2358",
+      "resets": [],
+      "since": "2026-11-27T23:15:27"
     },
     "7DA58FBE9FC55D27511E0B29B2CF4ECD2AF58AFE": {
       "alive_seconds": 67,
