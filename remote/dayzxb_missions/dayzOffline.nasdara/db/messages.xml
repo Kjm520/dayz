@@ -7,4 +7,9 @@
         <onconnect>1</onconnect>
         <text>Survivors: KJM52 21h 37m, WotEvaMan5248 1h 50m, TeamsterDan 1m.</text>
     </message>
+    <message>
+        <delay>60</delay>
+        <repeat>60</repeat>
+        <text>Survivors: KJM52 21h 37m, WotEvaMan5248 1h 50m, TeamsterDan 1m.</text>
+    </message>
 </messages>
