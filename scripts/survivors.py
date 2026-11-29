@@ -20,8 +20,8 @@ Inputs
 
 Output
   * remote/dayzxb_missions/<mission>/db/messages.xml   one message: the board as a single line,
-    shown once as the player connects (delay 0), with the three longest-living characters, the
-    last death and a note that it updates at restart. The engine reads the file at server start;
+    shown once as the player connects (delay 0), with the three longest-living characters and
+    the last death. The engine reads the file at server start;
     the survivor-board workflow uploads it whenever the board changed, Nitrado's daily restart
     puts it in front of players, and a [restart] deploy applies it at once. Nothing else may live
     in this file; it is rewritten whole.
@@ -278,13 +278,11 @@ def board_text(ledger):
     parts = []
     if living:
         ranked = ", ".join(f"{p['name']} {fmt_duration(p['alive_seconds'])}" for p in living[:TOP])
-        parts.append(f"Longest alive: {ranked}.")
+        parts.append(f"Survivors: {ranked}.")
     deaths = [d for p in players for d in p["deaths"]]
     if deaths:
         d = max(deaths, key=lambda d: d["at"])
         parts.append(f"Last death: {d['name']}, {d['cause']} after {fmt_duration(d['alive_seconds'])}.")
-    if parts:
-        parts.append("Updates at restart.")
     return " ".join(parts) if parts else None
 
 
