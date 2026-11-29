@@ -2,27 +2,29 @@
 Survivor board: turns the server's admin logs into the in-game messages that greet a
 player on connect with the longest-living characters and the last death.
 
-    python scripts/survivors.py                                   # ingest new logs, update the ledger, render
+    python scripts/survivors.py                                   # rebuild the ledger and the board from the archive
     python scripts/survivors.py --mission dayzOffline.nasdara     # first run, or after a map switch
     python scripts/survivors.py --since 2026-12-01                # ignore logs older than a wipe
-    python scripts/survivors.py --rebuild                         # recompute the ledger from every archived log
 
 Inputs
   * nitrado-logs/**/*.ADM   the archived admin logs. nitrado-logs/adm/ is the committed archive
-                            that the survivor-board workflow fills every night; any other folder
-                            there is a hand pull and gitignored. Folders whose name starts with
-                            "!scrap" are skipped. The same file name in two folders is read once,
-                            taking the larger copy.
-  * data/survivors.json     the ledger: which logs were ingested, every character's time alive,
-                            every death. History survives logs that are no longer around, so a
-                            log is read once and only new files are ingested on later runs.
+                            that the survivor-board workflow fills every couple of hours; the
+                            running instance's log sits in it as a partial copy that grows until
+                            the instance stops. Any other folder there is a hand pull and
+                            gitignored. Folders whose name starts with "!scrap" are skipped. The
+                            same file name in two folders is read once, taking the larger copy.
+  * data/survivors.json     the ledger: every character's time alive and every death, with the
+                            mission and the --since date remembered. It is recomputed from the
+                            archive on every run, so it never drifts from it and a log that grew
+                            is simply read again; the committed archive is the history.
 
 Output
   * remote/dayzxb_missions/<mission>/db/messages.xml   one message: the board as a single line,
     shown once as the player connects (delay 0), with the three longest-living characters, the
     last death and a note that it updates at restart. The engine reads the file at server start;
-    the survivor-board workflow uploads it and restarts the server whenever the board changed, and
-    a [restart] deploy applies it too. Nothing else may live in this file; it is rewritten whole.
+    the survivor-board workflow uploads it whenever the board changed, Nitrado's daily restart
+    puts it in front of players, and a [restart] deploy applies it at once. Nothing else may live
+    in this file; it is rewritten whole.
 
 What counts
   * A character belongs to the player's id hash, never the name. Names can change, so the board
@@ -33,8 +35,9 @@ What counts
   * A character ends at a "(DEAD)" line, which names the killer where there is one, and the
     player's next character starts there. It also ends silently when a connect lands farther than
     RESET_DISTANCE from the last clean logout position: the engine restores the exact position on
-    login, so a different place means a death we never saw (a log gap) or a wipe. A character
-    older than the archive counts from its first logged connect.
+    login (measured: 16 of 16 logins in continuous logs within 0.4 m, across restarts), so a
+    different place means a death in a log we never had, or a wipe. A character older than the
+    archive counts from its first logged connect.
 """
 import argparse
 import json
@@ -281,7 +284,7 @@ def board_text(ledger):
         d = max(deaths, key=lambda d: d["at"])
         parts.append(f"Last death: {d['name']}, {d['cause']} after {fmt_duration(d['alive_seconds'])}.")
     if parts:
-        parts.append("Board updates at restart.")
+        parts.append("Updates at restart.")
     return " ".join(parts) if parts else None
 
 
@@ -323,14 +326,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--mission", help="mission folder that gets the board, e.g. dayzOffline.nasdara (remembered)")
     ap.add_argument("--since", help="ignore logs that start before this date, YYYY-MM-DD (remembered)")
-    ap.add_argument("--rebuild", action="store_true", help="forget every ingested log and read the archive again")
     ap.add_argument("--logs", default=LOGS_DIR, help=argparse.SUPPRESS)
     ap.add_argument("--ledger", default=LEDGER_PATH, help=argparse.SUPPRESS)
     ap.add_argument("--missions-dir", default=MISSIONS_DIR, help=argparse.SUPPRESS)
     args = ap.parse_args()
 
-    ledger = load_ledger(args.ledger)
-    mission = args.mission or ledger["mission"]
+    previous = load_ledger(args.ledger)  # only what it remembers matters: the mission and the since date
+    mission = args.mission or previous["mission"]
     if not mission:
         sys.exit("First run: name the mission that gets the board, e.g. --mission dayzOffline.nasdara")
     out_dir = os.path.join(args.missions_dir, mission, "db")
@@ -340,27 +342,19 @@ def main():
     if os.path.exists(out_path) and not is_generated(out_path):
         sys.exit(f"{rel(out_path)} was not written by this script; move it away, the board owns that file")
 
-    rebuild = args.rebuild
-    if ledger["mission"] and mission != ledger["mission"]:
-        old = os.path.join(args.missions_dir, ledger["mission"], "db", "messages.xml")
+    if previous["mission"] and mission != previous["mission"]:
+        old = os.path.join(args.missions_dir, previous["mission"], "db", "messages.xml")
         if is_generated(old):
             os.remove(old)
             print(f"removed {rel(old)}: the board moved to {mission}")
-        print(f"mission changed from {ledger['mission']} to {mission}: characters start over")
-        rebuild = True
-    if args.since:
-        datetime.strptime(args.since, "%Y-%m-%d")
-        if args.since != ledger["since"]:
-            rebuild = True
-    since = args.since or ledger["since"]
-    if rebuild:
-        ledger = {"mission": mission, "since": since, "files": {}, "players": {}}
-    ledger["mission"] = mission
-    ledger["since"] = since
+        print(f"mission changed from {previous['mission']} to {mission}; pass --since if the characters were wiped")
+    since = args.since or previous["since"]
+    if since:
+        datetime.strptime(since, "%Y-%m-%d")
+    ledger = {"mission": mission, "since": since, "files": {}, "players": {}}
 
     logs = find_logs(args.logs)
     ordered = sorted(logs.items(), key=lambda kv: (log_start(kv[1]) or datetime.max, kv[0]))
-    ingested = 0
     for name, path in ordered:
         start = log_start(path)
         if start is None:
@@ -368,20 +362,12 @@ def main():
             continue
         if since and start.date().isoformat() < since:
             continue
-        size = os.path.getsize(path)
-        known = ledger["files"].get(name)
-        if known:
-            if size > known["bytes"]:
-                print(f"warning: {name} is larger than when it was ingested; run --rebuild to read it again")
-            continue
         first, last = ingest(ledger, path)
         ledger["files"][name] = {
             "start": fmt_time(start),
             "end": fmt_time(last or start),
-            "bytes": size,
+            "bytes": os.path.getsize(path),
         }
-        ingested += 1
-        print(f"ingested {name}  {fmt_time(start)} .. {fmt_time(last or start)}")
     if not ledger["files"]:
         sys.exit(f"no admin logs under {rel(args.logs)}; nothing to build a board from")
 
@@ -390,7 +376,7 @@ def main():
     board = board_text(ledger)
     render(board, as_of, out_path)
 
-    print(f"\n{ingested} new log(s), {len(ledger['files'])} in the ledger, board as of {as_of}")
+    print(f"{len(ledger['files'])} log(s) read, board as of {as_of}")
     for pid, p in sorted(ledger["players"].items(), key=lambda kv: -kv[1]["alive_seconds"]):
         print(f"  {p['name']:<20} alive {fmt_duration(p['alive_seconds']):<12} since {p['since']}  "
               f"deaths {len(p['deaths'])}  resets {len(p['resets'])}  last seen {p['last_seen']}")

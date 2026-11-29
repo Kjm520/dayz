@@ -3,6 +3,7 @@
 DEFAULT/
 .tools/
 dist/
+__pycache__/
 nitrado-logs/*
 !nitrado-logs/adm/
 

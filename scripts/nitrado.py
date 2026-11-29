@@ -1,12 +1,11 @@
 """
 Nitrado: the server side of the deploy and survivor-board workflows. The Nitrado API for
-restarts and server status, the FTP for pulling logs and uploading single files.
+restarts and for reading the server's log folder, the FTP for uploading single files.
 
     python scripts/nitrado.py restart --note "deploy abc1234" --player-message "Restarting for a config update"
-    python scripts/nitrado.py wait-started --timeout 10
-    python scripts/nitrado.py logs list                      # names of the ADM and RPT files on the server
-    python scripts/nitrado.py logs pull --adm nitrado-logs/adm --rpt /tmp/rpt --after before.txt --timeout 15
-    python scripts/nitrado.py put remote/dayzxb_missions/dayzOffline.nasdara/db/messages.xml \
+    python scripts/nitrado.py logs list                      # the server's ADM and RPT files: size, age of the copy
+    python scripts/nitrado.py logs pull --adm nitrado-logs/adm --rpt /tmp/rpt
+    python scripts/nitrado.py put remote/dayzxb_missions/dayzOffline.nasdara/db/messages.xml \\
                                   /dayzxb_missions/dayzOffline.nasdara/db/messages.xml
 
 Credentials come from the environment, never from arguments: NITRADO_SERVICE_TOKEN (a long-life
@@ -14,13 +13,13 @@ token with the "service" scope) for the API; FTP_HOST, FTP_PORT (optional, 21), 
 FTP_PASSWORD for the FTP. The workflows pass the repository secrets. Nothing here prints a
 credential or a whole API reply: the gameserver details reply carries the FTP password.
 
-The running instance writes its logs to a working copy that reaches FTP only when the instance
-stops, and while the stop syncs that copy back the log folder is missing from the FTP altogether
-(NLST answers 450 within seconds of a restart request, seen 2026-11-27). `logs pull --after
-<listing>` therefore retries FTP errors, waits for an admin log that was not in a listing taken
-before the restart and for its size to hold still across two polls, then pulls every ADM (and
-RPT) the local folder lacks or holds at a different size. On timeout it warns and pulls what is
-there, so a job never fails for a slow sync.
+The game writes its logs into a working directory that the API's file server reads (Nitrado's
+"noftp" mount, `game_specific.path` in the gameserver details) as a copy refreshed every few
+minutes, with the running instance's logs under their final timestamped names from the first
+second. The FTP tree is a second copy, brought up to date only when the instance stops and
+missing altogether for the seconds the stop takes. So logs are read through the API, and the
+running instance's admin log is a partial file that grows from one pull to the next: `logs pull`
+downloads every ADM (and RPT) the local folder lacks or holds at a different size.
 """
 import argparse
 import ftplib
@@ -33,10 +32,7 @@ import urllib.parse
 import urllib.request
 
 API = os.environ.get("NITRADO_API", "https://api.nitrado.net")
-LOG_DIR = "/dayzxb/config"
 LOG_SUFFIXES = (".ADM", ".RPT")
-STATUS_POLL_SECONDS = 10
-FTP_POLL_SECONDS = 20
 
 
 def env(name):
@@ -44,11 +40,6 @@ def env(name):
     if not value:
         sys.exit(f"{name} is not set")
     return value
-
-
-def warn(text):
-    """A warning annotation on the run under GitHub Actions, a plain line anywhere else."""
-    print(("::warning::" if os.environ.get("GITHUB_ACTIONS") else "warning: ") + text, flush=True)
 
 
 # --- Nitrado API ----------------------------------------------------------------------------
@@ -85,8 +76,13 @@ def service_id():
     return gameservers[0]["id"]
 
 
-def server_status(sid):
-    return api("GET", f"/services/{sid}/gameservers")["data"]["gameserver"]["status"]
+def log_folder(sid):
+    """The game's log folder on the API's file server, from the gameserver details."""
+    details = api("GET", f"/services/{sid}/gameservers")["data"]["gameserver"]
+    path = (details.get("game_specific") or {}).get("path")
+    if not path:
+        sys.exit("the gameserver details carry no game_specific.path, so the log folder is unknown")
+    return path.rstrip("/") + "/config"
 
 
 def cmd_restart(args):
@@ -95,117 +91,85 @@ def cmd_restart(args):
     print(f"restart requested: {reply.get('message', 'ok')}")
 
 
-def cmd_wait_started(args):
-    """Poll until Nitrado reports the server started. Call it once the stop is known to have
-    happened (a flushed log on FTP, or a restart requested long enough ago), since a restart
-    that has not begun yet still reads as started."""
-    sid = service_id()
-    deadline = time.monotonic() + args.timeout * 60
-    last = None
-    while True:
-        status = server_status(sid)
-        if status != last:
-            print(f"server status: {status}", flush=True)
-            last = status
-        if status == "started":
-            return
-        if time.monotonic() > deadline:
-            sys.exit(f"server still {status} after {args.timeout} minutes")
-        time.sleep(STATUS_POLL_SECONDS)
+# --- logs, through the API's file server ----------------------------------------------------
 
 
-# --- FTP ------------------------------------------------------------------------------------
+def remote_logs(sid, folder):
+    """{name: (bytes, modified epoch)} for every ADM and RPT file in the folder."""
+    query = urllib.parse.quote(folder)
+    entries = api("GET", f"/services/{sid}/gameservers/file_server/list?dir={query}")["data"]["entries"]
+    return {e["name"]: (int(e["size"]), int(e["modified_at"]))
+            for e in entries if e.get("name", "").upper().endswith(LOG_SUFFIXES)}
 
 
-def ftp_connect():
-    """A logged-in connection. Raises ftplib.all_errors; the caller decides whether to retry."""
-    ftp = ftplib.FTP()
-    ftp.connect(env("FTP_HOST"), int(os.environ.get("FTP_PORT") or 21), timeout=60)
-    ftp.login(env("FTP_USERNAME"), env("FTP_PASSWORD"))
-    return ftp
+def download(sid, remote_path, target):
+    """Fetch one file through the one-off URL the API hands out for it."""
+    query = urllib.parse.quote(remote_path)
+    url = api("GET", f"/services/{sid}/gameservers/file_server/download?file={query}")["data"]["token"]["url"]
+    try:
+        with urllib.request.urlopen(url, timeout=120) as r, open(target, "wb") as f:
+            while chunk := r.read(1 << 16):
+                f.write(chunk)
+    except (urllib.error.URLError, OSError) as e:
+        sys.exit(f"download of {remote_path.rsplit('/', 1)[-1]} failed: {e}")
 
 
-def ftp_error(e):
-    """Stop with the server's reply on one line; replies never carry the password."""
-    sys.exit(f"FTP {os.environ.get('FTP_HOST')}: {e}")
+def fmt_age(seconds):
+    minutes = int(seconds) // 60
+    if minutes < 120:
+        return f"{minutes} min"
+    if minutes < 48 * 60:
+        return f"{minutes // 60} h"
+    return f"{minutes // (24 * 60)} d"
 
 
-def remote_logs(ftp):
-    """{name: bytes} for every ADM and RPT file in the server's log folder."""
-    names = [entry.rsplit("/", 1)[-1] for entry in ftp.nlst(LOG_DIR)]
-    ftp.voidcmd("TYPE I")  # the listing switches the connection to ASCII; SIZE is a binary-mode command
-    return {name: ftp.size(f"{LOG_DIR}/{name}") for name in names if name.upper().endswith(LOG_SUFFIXES)}
-
-
-def is_adm(name):
-    return name.upper().endswith(".ADM")
-
-
-def pull_logs(ftp, remote, suffix, into):
+def pull_logs(sid, folder, remote, suffix, into):
     """Download the files with this suffix that are missing locally or differ in size."""
     os.makedirs(into, exist_ok=True)
     pulled = []
-    for name, size in sorted(remote.items()):
+    for name, (size, _) in sorted(remote.items()):
         if not name.upper().endswith(suffix):
             continue
         target = os.path.join(into, name)
         if os.path.exists(target) and os.path.getsize(target) == size:
             continue
-        with open(target, "wb") as f:
-            ftp.retrbinary(f"RETR {LOG_DIR}/{name}", f.write)
+        download(sid, f"{folder}/{name}", target)
         pulled.append(name)
         print(f"pulled {name} ({size} bytes)", flush=True)
     return pulled
 
 
 def cmd_logs_list(args):
-    try:
-        with ftp_connect() as ftp:
-            names = sorted(remote_logs(ftp))
-    except ftplib.all_errors as e:
-        ftp_error(e)
-    print("\n".join(names))
+    sid = service_id()
+    now = time.time()
+    for name, (size, modified) in sorted(remote_logs(sid, log_folder(sid)).items()):
+        print(f"{size:>10}  {fmt_age(now - modified):>7} old  {name}")
 
 
 def cmd_logs_pull(args):
-    """Download the logs the local folders lack. With --after, first sit out the restart: the
-    log folder is gone from the FTP while the stop syncs the working copy back, so FTP errors
-    are retried until the deadline, and a new admin log counts only once it is listed with the
-    same size on two polls in a row, so a file still being copied is never pulled."""
-    before = None
-    if args.after:
-        with open(args.after, encoding="utf-8") as f:
-            before = {line.strip() for line in f if line.strip()}
-    deadline = time.monotonic() + args.timeout * 60
-    previous = {}
-    while True:
-        try:
-            with ftp_connect() as ftp:  # a fresh connection per poll; none is held open while waiting
-                remote = remote_logs(ftp)
-                fresh = sorted(n for n in remote if is_adm(n) and n not in before) if before is not None else []
-                settled = bool(fresh) and all(previous.get(n) == remote[n] for n in fresh)
-                waiting = before is not None and not settled and time.monotonic() < deadline
-                if not waiting:
-                    if settled:
-                        print("new since the listing: " + ", ".join(fresh))
-                    elif before is not None:
-                        warn(f"no settled new admin log on FTP after {args.timeout:g} minutes; pulling what is there")
-                    pulled = pull_logs(ftp, remote, ".ADM", args.adm)
-                    if args.rpt:
-                        pulled += pull_logs(ftp, remote, ".RPT", args.rpt)
-                previous = remote
-            note = "waiting for the stopped instance's admin log to reach FTP and hold its size"
-        except ftplib.all_errors as e:
-            if before is None or time.monotonic() >= deadline:
-                ftp_error(e)
-            waiting = True
-            note = f"FTP not ready while the server restarts ({e})"
-        if not waiting:
-            break
-        print(note + " ...", flush=True)
-        time.sleep(FTP_POLL_SECONDS)
-    print(f"{len(pulled)} file(s) pulled; the server holds {sum(map(is_adm, remote))} ADM and "
-          f"{len(remote) - sum(map(is_adm, remote))} RPT")
+    sid = service_id()
+    folder = log_folder(sid)
+    remote = remote_logs(sid, folder)
+    adms = {name: v for name, v in remote.items() if name.upper().endswith(".ADM")}
+    if adms:
+        name = max(adms)  # the names sort by start time, so this is the running instance's
+        size, modified = adms[name]
+        print(f"running instance's admin log: {name}, {size} bytes, copy {fmt_age(time.time() - modified)} old")
+    pulled = pull_logs(sid, folder, remote, ".ADM", args.adm)
+    if args.rpt:
+        pulled += pull_logs(sid, folder, remote, ".RPT", args.rpt)
+    print(f"{len(pulled)} file(s) pulled; the server holds {len(adms)} ADM and {len(remote) - len(adms)} RPT")
+
+
+# --- FTP ------------------------------------------------------------------------------------
+
+
+def ftp_connect():
+    """A logged-in connection. Raises ftplib.all_errors."""
+    ftp = ftplib.FTP()
+    ftp.connect(env("FTP_HOST"), int(os.environ.get("FTP_PORT") or 21), timeout=60)
+    ftp.login(env("FTP_USERNAME"), env("FTP_PASSWORD"))
+    return ftp
 
 
 def cmd_put(args):
@@ -213,7 +177,7 @@ def cmd_put(args):
         with ftp_connect() as ftp, open(args.local, "rb") as f:
             ftp.storbinary(f"STOR {args.remote}", f)
     except ftplib.all_errors as e:
-        ftp_error(e)
+        sys.exit(f"FTP {os.environ.get('FTP_HOST')}: {e}")  # replies never carry the password
     print(f"uploaded {args.local} -> {args.remote}")
 
 
@@ -229,21 +193,15 @@ def main():
     p.add_argument("--player-message", default="Restarting", help="shown to players before the restart")
     p.set_defaults(func=cmd_restart)
 
-    p = sub.add_parser("wait-started", help="wait until Nitrado reports the server started")
-    p.add_argument("--timeout", type=float, default=10, help="minutes (default 10)")
-    p.set_defaults(func=cmd_wait_started)
-
     logs = sub.add_parser("logs", help="the server's ADM and RPT files").add_subparsers(dest="action", required=True)
-    p = logs.add_parser("list", help="print the names on the server, one per line")
+    p = logs.add_parser("list", help="print size, age of the copy and name, one file per line")
     p.set_defaults(func=cmd_logs_list)
-    p = logs.add_parser("pull", help="download what the local folders lack")
+    p = logs.add_parser("pull", help="download what the local folders lack or hold at another size")
     p.add_argument("--adm", required=True, help="folder for the admin logs")
     p.add_argument("--rpt", help="folder for the RPT logs (not pulled without it)")
-    p.add_argument("--after", metavar="LISTING", help="a `logs list` output taken before a restart: wait for an ADM not in it")
-    p.add_argument("--timeout", type=float, default=15, help="minutes to wait with --after (default 15)")
     p.set_defaults(func=cmd_logs_pull)
 
-    p = sub.add_parser("put", help="upload one file")
+    p = sub.add_parser("put", help="upload one file over FTP")
     p.add_argument("local")
     p.add_argument("remote", help="absolute path on the server")
     p.set_defaults(func=cmd_put)
