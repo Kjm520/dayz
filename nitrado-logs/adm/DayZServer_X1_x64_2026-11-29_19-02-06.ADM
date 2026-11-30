@@ -1,0 +1,66 @@
+
+
+******************************************************************************
+AdminLog started on 2026-11-29 at 19:02:06
+19:05:03 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE) is connecting
+19:05:14 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<13913.5, 13112.1, 201.0>) is connected
+19:07:52 | ##### PlayerList log: 1 players
+19:07:52 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<13227.2, 12131.2, 178.5>)
+19:07:52 | #####
+19:12:52 | ##### PlayerList log: 1 players
+19:12:52 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<9846.6, 11791.3, 199.4>)
+19:12:52 | #####
+19:17:52 | ##### PlayerList log: 1 players
+19:17:52 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<8775.9, 12335.9, 230.6>)
+19:17:52 | #####
+19:22:52 | ##### PlayerList log: 1 players
+19:22:52 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<8747.6, 12412.7, 231.4>)
+19:22:52 | #####
+19:27:52 | ##### PlayerList log: 1 players
+19:27:52 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7977.1, 13197.1, 282.6>)
+19:27:52 | #####
+19:32:51 | ##### PlayerList log: 1 players
+19:32:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<6697.1, 13419.8, 305.2>)
+19:32:51 | #####
+19:37:51 | ##### PlayerList log: 1 players
+19:37:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<4061.1, 14076.8, 296.7>)
+19:37:51 | #####
+19:42:51 | ##### PlayerList log: 1 players
+19:42:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3551.5, 14406.4, 303.7>)
+19:42:51 | #####
+19:47:51 | ##### PlayerList log: 1 players
+19:47:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3611.7, 14557.2, 378.2>)
+19:47:51 | #####
+19:52:51 | ##### PlayerList log: 1 players
+19:52:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3606.8, 14556.6, 376.3>)
+19:52:51 | #####
+19:57:51 | ##### PlayerList log: 1 players
+19:57:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3549.7, 14473.1, 377.2>)
+19:57:51 | #####
+19:58:21 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3520.5, 14441.1, 370.1>)[HP: 99.9918] hit by FallDamageHealth
+20:02:51 | ##### PlayerList log: 1 players
+20:02:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3368.3, 14335.5, 376.6>)
+20:02:51 | #####
+20:07:51 | ##### PlayerList log: 1 players
+20:07:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3147.8, 14659, 323.1>)
+20:07:51 | #####
+20:12:51 | ##### PlayerList log: 1 players
+20:12:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3029.1, 14730.6, 319.8>)
+20:12:51 | #####
+20:17:51 | ##### PlayerList log: 1 players
+20:17:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<3611.2, 14556.9, 377.1>)
+20:17:51 | #####
+20:22:51 | ##### PlayerList log: 1 players
+20:22:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<2884.4, 15715.7, 386.0>)
+20:22:51 | #####
+20:27:51 | ##### PlayerList log: 1 players
+20:27:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<2902.4, 15840.1, 385.8>)
+20:27:51 | #####
+20:32:51 | ##### PlayerList log: 1 players
+20:32:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<2877.1, 15824.4, 386.1>)
+20:32:51 | #####
+20:37:51 | ##### PlayerList log: 1 players
+20:37:51 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<2911.0, 15796.7, 385.8>)
+20:37:51 | #####
+20:40:37 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<2884.0, 15717.3, 386.0>) performed EmoteSitA with ASVAL
+20:40:40 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<2884.3, 15717.3, 386.1>) has been disconnected
