@@ -279,7 +279,7 @@ def board_text(ledger):
     living = sorted((p for p in players if p["alive_seconds"] > 0), key=lambda p: -p["alive_seconds"])
     parts = []
     if living:
-        ranked = ", ".join(f"{p['name']} {fmt_duration(p['alive_seconds'])}" for p in living[:TOP])
+        ranked = ", ".join(f"{p['name']} - {fmt_duration(p['alive_seconds'])}" for p in living[:TOP])
         parts.append(f"Survivors: {ranked}.")
     deaths = [d for p in players for d in p["deaths"]]
     if deaths:
