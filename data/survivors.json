@@ -306,15 +306,25 @@
       "start": "2026-12-05T01:06:11"
     },
     "DayZServer_X1_x64_2026-12-05_05-05-02.ADM": {
-      "bytes": 124,
-      "end": "2026-12-05T05:05:02",
+      "bytes": 2618,
+      "end": "2026-12-05T07:25:19",
       "start": "2026-12-05T05:05:02"
+    },
+    "DayZServer_X1_x64_2026-12-05_09-11-26.ADM": {
+      "bytes": 11932,
+      "end": "2026-12-05T13:00:23",
+      "start": "2026-12-05T09:11:26"
+    },
+    "DayZServer_X1_x64_2026-12-05_13-01-52.ADM": {
+      "bytes": 1341,
+      "end": "2026-12-05T15:22:36",
+      "start": "2026-12-05T13:01:52"
     }
   },
   "mission": "dayzOffline.nasdara",
   "players": {
     "0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0": {
-      "alive_seconds": 6235,
+      "alive_seconds": 7982,
       "clean_logout": true,
       "deaths": [
         {
@@ -343,11 +353,11 @@
         }
       ],
       "last_pos": [
-        6202.7,
-        11941.5,
-        279.0
+        6135.6,
+        11852.6,
+        282.2
       ],
-      "last_seen": "2026-12-04T23:43:18",
+      "last_seen": "2026-12-05T07:25:19",
       "name": "Lokimotive76",
       "resets": [],
       "since": "2026-12-04T21:59:23"
@@ -422,15 +432,15 @@
       "since": "2026-11-26T22:00:19"
     },
     "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
-      "alive_seconds": 105110,
-      "clean_logout": true,
+      "alive_seconds": 105844,
+      "clean_logout": false,
       "deaths": [],
       "last_pos": [
-        7642.1,
-        5748.1,
-        192.3
+        7645.0,
+        5741.8,
+        191.9
       ],
-      "last_seen": "2026-12-05T00:10:00",
+      "last_seen": "2026-12-05T15:22:36",
       "name": "KJM52",
       "resets": [
         {
@@ -459,6 +469,20 @@
         }
       ],
       "since": "2026-11-22T14:17:31"
+    },
+    "C96863EA7EB85CAD5588213792DC51D21A5D187D": {
+      "alive_seconds": 2777,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        7003.6,
+        11806.2,
+        353.3
+      ],
+      "last_seen": "2026-12-05T13:00:23",
+      "name": "loneRonin882282",
+      "resets": [],
+      "since": "2026-12-05T12:13:55"
     }
   },
   "since": null

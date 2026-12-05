@@ -2,3 +2,32 @@
 
 ******************************************************************************
 AdminLog started on 2026-12-05 at 05:05:02
+06:48:09 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0) is connecting
+06:48:57 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6202.7, 11941.5, 279.0>) is connected
+06:50:50 | ##### PlayerList log: 1 players
+06:50:50 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6167.2, 11942.7, 277.3>)
+06:50:50 | #####
+06:51:12 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6163.9, 11984.1, 277.8>) performed EmoteSitA
+06:51:16 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6164.1, 11984.1, 277.8>) has been disconnected
+06:58:08 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0) is connecting
+06:58:31 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6164.1, 11984.1, 277.8>) is connected
+07:00:49 | ##### PlayerList log: 1 players
+07:00:49 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6152.3, 11979, 277.8>)
+07:00:49 | #####
+07:05:49 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6117.8, 11949.7, 275.9>)[HP: 100] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+07:05:49 | ##### PlayerList log: 1 players
+07:05:49 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6118.8, 11950.5, 276.0>)
+07:05:49 | #####
+07:10:49 | ##### PlayerList log: 1 players
+07:10:49 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6107.7, 11909.7, 277.2>)
+07:10:49 | #####
+07:14:03 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6080.7, 11895.4, 277.0>)[HP: 98.5375] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+07:14:04 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6083.1, 11895.4, 276.9>)[HP: 98.5375] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+07:15:49 | ##### PlayerList log: 1 players
+07:15:49 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6078.6, 11919.1, 277.1>)
+07:15:49 | #####
+07:20:49 | ##### PlayerList log: 1 players
+07:20:49 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6095.3, 11834.7, 277.2>)
+07:20:49 | #####
+07:25:16 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6135.4, 11852.6, 282.2>) performed EmoteSitA
+07:25:19 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6135.6, 11852.6, 282.2>) has been disconnected
