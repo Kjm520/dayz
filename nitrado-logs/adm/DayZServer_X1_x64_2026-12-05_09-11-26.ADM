@@ -1,0 +1,89 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-05 at 09:11:26
+12:13:55 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D) is connecting
+12:14:06 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6848.0, 13512.1, 315.2>) is connected
+12:15:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6803.3, 13467.4, 307.0>)[HP: 97.9704] hit by FallDamageHealth
+12:16:07 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6831.3, 13412.3, 299.8>)[HP: 98.222] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+12:17:11 | ##### PlayerList log: 1 players
+12:17:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6969.9, 13401.3, 299.1>)
+12:17:11 | #####
+12:19:33 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6897.9, 13097.1, 267.4>)[HP: 97.9711] hit by FallDamageHealth
+12:22:11 | ##### PlayerList log: 1 players
+12:22:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6860.8, 12959.4, 253.8>)
+12:22:11 | #####
+12:23:13 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6848.8, 12925.8, 252.8>)[HP: 94.9225] hit by FallDamageHealth
+12:23:25 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6815.9, 12942, 253.6>)[HP: 89.1079] hit by Infected into Torso(1) for 6.175 damage (MeleeInfected)
+12:23:56 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6880, 12934.6, 253.5>)[HP: 89.2935] hit by Infected into LeftArm(18) for 8.075 damage (MeleeInfectedLong)
+12:24:00 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6880.7, 12934.5, 253.5>)[HP: 88.7664] hit by Infected into RightArm(17) for 6.175 damage (MeleeInfected)
+12:24:02 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6882.9, 12934.5, 253.5>)[HP: 82.6817] hit by Infected into Torso(1) for 6.175 damage (MeleeInfected)
+12:27:11 | ##### PlayerList log: 1 players
+12:27:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7015.9, 12899.7, 253.1>)
+12:27:11 | #####
+12:28:35 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7102.6, 12720, 245.1>)[HP: 90.0133] hit by FallDamageHealth
+12:29:30 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7147.7, 12625.8, 243.0>)[HP: 89.1917] hit by FallDamageHealth
+12:31:39 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7084.0, 12477.5, 237.1>)[HP: 93.0736] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+12:31:40 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7081.5, 12477.6, 237.1>)[HP: 93.0736] hit by Infected into LeftArm(18) for 0 damage (Dummy_Light)
+12:32:11 | ##### PlayerList log: 1 players
+12:32:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7038.8, 12466.5, 238.4>)
+12:32:11 | #####
+12:34:33 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7053.1, 12448.2, 237.1>)[HP: 96.3892] hit by FallDamageHealth
+12:35:42 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6953.5, 12215, 278.3>)[HP: 97.003] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+12:35:48 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6948.7, 12227.1, 276.6>)[HP: 96.5336] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+12:35:56 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6949.5, 12234.7, 275.3>)[HP: 96.1542] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+12:36:00 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6956.5, 12250.3, 271.9>)[HP: 91.0443] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+12:36:06 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6948.5, 12233, 275.6>)[HP: 90.5745] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+12:36:10 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6951.5, 12215.8, 278.2>)[HP: 85.5554] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+12:36:10 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6951.6, 12215.8, 278.2>)[HP: 80.3554] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+12:36:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6952.4, 12215.4, 278.2>)[HP: 79.7054] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+12:36:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6952.3, 12214.2, 278.4>)[HP: 77.7929] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+12:36:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6952.6, 12213.9, 278.4>)[HP: 76.9429] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+12:36:42 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7007.5, 12141.6, 291.0>)[HP: 76.3823] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+12:36:42 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7007.5, 12141.6, 291.0>)[HP: 71.1823] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+12:36:42 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7007.5, 12141.6, 291.0>)[HP: 70.5323] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+12:36:47 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7007.7, 12142.4, 291.1>)[HP: 70.0615] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+12:36:47 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7007.6, 12142.4, 291.0>)[HP: 70.0615] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+12:37:11 | ##### PlayerList log: 1 players
+12:37:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7005.0, 12141.2, 291.3>)
+12:37:11 | #####
+12:38:00 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7007.6, 12140.9, 291.4>)[HP: 72.0301] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+12:38:05 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7008.2, 12141.6, 290.1>)[HP: 71.342] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+12:39:04 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6979.2, 12054.2, 303.9>)[HP: 72.3152] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+12:39:48 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6908.1, 12049.7, 308.7>)[HP: 71.992] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+12:39:51 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6907.3, 12049.7, 308.8>)[HP: 70.6111] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+12:39:52 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6907.9, 12051.6, 308.4>)[HP: 69.7611] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+12:39:54 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6908.0, 12051.9, 308.3>)[HP: 63.0427] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+12:39:55 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6908.5, 12051.3, 308.2>)[HP: 62.2743] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+12:40:01 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6911.5, 12058.1, 306.3>)[HP: 62.356] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+12:40:04 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6911.9, 12061, 305.8>)[HP: 55.6375] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+12:40:05 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6911.6, 12061.7, 305.7>)[HP: 50.5191] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+12:40:37 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6902.8, 12008.7, 313.6>)[HP: 50.6857] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+12:40:45 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6901.5, 12010.3, 313.0>)[HP: 50.9312] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+12:41:18 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6927.5, 12008, 313.3>)[HP: 47.9348] hit by FallDamageHealth
+12:41:30 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6945.3, 11996.8, 314.2>)[HP: 46.3509] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+12:42:11 | ##### PlayerList log: 1 players
+12:42:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6876.7, 12022.9, 312.9>)
+12:42:11 | #####
+12:45:36 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6890.7, 12012.2, 316.6>)[HP: 51.2384] hit by FallDamageHealth
+12:45:41 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6892.5, 12015.8, 313.1>)[HP: 47.9253] hit by FallDamageHealth
+12:45:50 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6870.3, 12026.1, 312.8>)[HP: 46.2641] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+12:45:57 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6874.1, 12016.3, 313.1>)[HP: 45.8655] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+12:46:00 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6874.2, 12007.5, 314.3>)[HP: 40.749] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+12:47:11 | ##### PlayerList log: 1 players
+12:47:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6874.0, 12006.1, 314.6>)
+12:47:11 | #####
+12:52:11 | ##### PlayerList log: 1 players
+12:52:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6803.6, 12055.8, 312.5>)
+12:52:11 | #####
+12:52:26 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6804.9, 12050.5, 310.7>)[HP: 50.0089] hit by FallDamageHealth
+12:53:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6793.4, 11982.2, 323.6>)[HP: 44.5012] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+12:53:12 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6793.4, 11982.6, 323.6>)[HP: 43.9376] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+12:53:14 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6792.1, 11982.1, 323.6>)[HP: 43.0876] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+12:53:22 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6788.8, 11981.5, 323.6>)[HP: 43.3465] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+12:53:25 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6786.7, 11980.5, 323.6>)[HP: 43.4327] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+12:53:27 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<6788.0, 11978.7, 323.7>)[HP: 42.7826] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+12:57:11 | ##### PlayerList log: 1 players
+12:57:11 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7003.8, 11806.4, 353.5>)
+12:57:11 | #####
+13:00:23 | Player "loneRonin882282" (id=C96863EA7EB85CAD5588213792DC51D21A5D187D pos=<7003.6, 11806.2, 353.3>) has been disconnected
