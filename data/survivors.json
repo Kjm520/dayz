@@ -284,6 +284,21 @@
       "bytes": 124,
       "end": "2026-12-04T09:11:02",
       "start": "2026-12-04T09:11:02"
+    },
+    "DayZServer_X1_x64_2026-12-04_13-02-08.ADM": {
+      "bytes": 124,
+      "end": "2026-12-04T13:02:08",
+      "start": "2026-12-04T13:02:08"
+    },
+    "DayZServer_X1_x64_2026-12-04_17-02-54.ADM": {
+      "bytes": 124,
+      "end": "2026-12-04T17:02:54",
+      "start": "2026-12-04T17:02:54"
+    },
+    "DayZServer_X1_x64_2026-12-04_19-02-04.ADM": {
+      "bytes": 1888,
+      "end": "2026-12-04T19:42:50",
+      "start": "2026-12-04T19:02:04"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -358,15 +373,15 @@
       "since": "2026-11-26T22:00:19"
     },
     "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
-      "alive_seconds": 86770,
-      "clean_logout": true,
+      "alive_seconds": 89080,
+      "clean_logout": false,
       "deaths": [],
       "last_pos": [
-        2884.3,
-        15717.3,
-        386.1
+        4304.8,
+        12936.9,
+        351.0
       ],
-      "last_seen": "2026-11-29T20:40:40",
+      "last_seen": "2026-12-04T19:42:50",
       "name": "KJM52",
       "resets": [
         {
