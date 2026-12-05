@@ -85,17 +85,13 @@ def parse_time(s):
     return datetime.strptime(s, TIME_FORMAT)
 
 
+def hours(seconds):
+    """Connected time in the board's unit: hours to one decimal place, so under three minutes is 0."""
+    return round(seconds / 3600, 1)
+
+
 def fmt_duration(seconds):
-    minutes = int(seconds) // 60
-    if minutes < 1:
-        return "under a minute"
-    days, rest = divmod(minutes, 24 * 60)
-    hours, minutes = divmod(rest, 60)
-    if days:
-        return f"{days}d {hours}h"
-    if hours:
-        return f"{hours}h {minutes}m"
-    return f"{minutes}m"
+    return f"{hours(seconds):.1f}h"
 
 
 def distance(a, b):
@@ -274,9 +270,12 @@ def ingest(ledger, path):
 
 
 def board_text(ledger):
-    """The board as one line, or None when no character has logged time and nobody has died."""
+    """The board as one line, or None when no character has lived long enough to show and nobody has died.
+
+    A time that would print as 0.0h is never shown: such a character is left off the ranking,
+    and a death that quick is named without its "after"."""
     players = ledger["players"].values()
-    living = sorted((p for p in players if p["alive_seconds"] > 0), key=lambda p: -p["alive_seconds"])
+    living = sorted((p for p in players if hours(p["alive_seconds"]) > 0), key=lambda p: -p["alive_seconds"])
     parts = []
     if living:
         ranked = ", ".join(f"{p['name']} - {fmt_duration(p['alive_seconds'])}" for p in living[:TOP])
@@ -284,7 +283,8 @@ def board_text(ledger):
     deaths = [d for p in players for d in p["deaths"]]
     if deaths:
         d = max(deaths, key=lambda d: d["at"])
-        parts.append(f"Last death: {d['name']}, {d['cause']} after {fmt_duration(d['alive_seconds'])}.")
+        after = f" after {fmt_duration(d['alive_seconds'])}" if hours(d["alive_seconds"]) > 0 else ""
+        parts.append(f"Last death: {d['name']}, {d['cause']}{after}.")
     return " ".join(parts) if parts else None
 
 

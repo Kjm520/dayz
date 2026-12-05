@@ -5,11 +5,11 @@
     <message>
         <delay>0</delay>
         <onconnect>1</onconnect>
-        <text>Survivors: KJM52 - 21h 37m, WotEvaMan5248 - 1h 50m, TeamsterDan - 1m.</text>
+        <text>Survivors: KJM52 - 21.6h, WotEvaMan5248 - 1.8h.</text>
     </message>
     <message>
         <delay>60</delay>
         <repeat>60</repeat>
-        <text>Survivors: KJM52 - 21h 37m, WotEvaMan5248 - 1h 50m, TeamsterDan - 1m.</text>
+        <text>Survivors: KJM52 - 21.6h, WotEvaMan5248 - 1.8h.</text>
     </message>
 </messages>

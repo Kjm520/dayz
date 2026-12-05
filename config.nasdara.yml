@@ -56,9 +56,14 @@ AnimalDog_D_MULTIPLIER: 1.5 # 8 packs -> 12. Nasdara's answer to Sakhal's wolves
 # Sakhal's vanilla 5, and remote/env/bear_territories.xml is our own zone file: zones on Bohemia's
 # Nasdara wolf, mouflon and goat ground across the southern and eastern half, none in the
 # north-west quadrant where every fresh spawn is (!aux/make_bear_zones.py rebuilds it).
-# This multiplier is the verification setting: 40 bears so the first encounter comes quickly.
-# Drop to 1.0 once a bear has been seen; 0 turns them off again (nominal 0, as the mission shipped).
-AnimalBear_D_MULTIPLIER: 8.0 # 5 -> 40
+# 2026-12-05: nine days at 8x (40 bears), 36 h of play, ten of them within 600 m of a zone, and no
+# bear met. Two changes. remote/cfgeventspawns.xml now lists AnimalBear: every official map lists
+# each spawning animal event there, positions or not, and Nasdara's shipped file omits it because
+# the event shipped switched off. And env/bear_territories.xml is the generator's --ring test file
+# for now: six zones around KJM52's last position and nothing else, so at 1.0 the three bears the
+# event keeps alive all spawn there. Once a bear has been seen, regenerate the map-wide zones
+# (make_bear_zones.py without --ring) and set the density wanted; 0 turns bears off again.
+AnimalBear_D_MULTIPLIER: 1.0 # 5 -> 5, min and max 3: three bears, for the ring test
 
 # --- Vehicles (db/events.xml) ---
 
