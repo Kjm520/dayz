@@ -23,9 +23,9 @@ Output
     longest-living characters and the last death, as two messages: once as a player connects
     (delay 0, onconnect) and every REPEAT_MINUTES to everyone online. The engine reads the file
     at server start;
-    the survivor-board workflow uploads it whenever the board changed, Nitrado's daily restart
-    puts it in front of players, and a [restart] deploy applies it at once. Nothing else may live
-    in this file; it is rewritten whole.
+    the survivor-board workflow uploads it whenever the board changed, Nitrado's next scheduled
+    restart puts it in front of players, and any push to main applies it at once, since every
+    deploy restarts the server. Nothing else may live in this file; it is rewritten whole.
 
 What counts
   * A character belongs to the player's id hash, never the name. Names can change, so the board

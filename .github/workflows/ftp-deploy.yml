@@ -9,7 +9,7 @@ on:
       restart:
         description: "Restart the server after the upload"
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: read
@@ -54,11 +54,14 @@ jobs:
             **/.git*/**
 
       - name: Restart the server
-        # Opt in per push with [restart] in the commit message (or the checkbox on a manual run), so a
-        # README edit does not bounce the server. This step only starts after the upload step has
-        # returned, then waits a moment for Nitrado to settle the FTP writes before the restart copies
-        # the mission. The token is a Nitrado long-life token with the "service" scope.
-        if: contains(github.event.head_commit.message, '[restart]') || inputs.restart
+        # Every push restarts the server, so a config change is live at once without anyone having to
+        # remember a tag. Opt out with [no-restart] in any commit message of the push (all of them are
+        # checked, so the tag survives a merge commit on top), or untick the box on a manual run. The
+        # survivor-board bot pushes with the workflow token, which never triggers this workflow. This
+        # step only starts after the upload step has returned, then waits a moment for Nitrado to
+        # settle the FTP writes before the restart copies the mission. The token is a Nitrado
+        # long-life token with the "service" scope.
+        if: inputs.restart || (github.event_name == 'push' && !contains(join(github.event.commits.*.message, ' '), '[no-restart]'))
         env:
           NITRADO_SERVICE_TOKEN: ${{ secrets.NITRADO_SERVICE_TOKEN }}
         run: |
