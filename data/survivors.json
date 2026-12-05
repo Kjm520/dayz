@@ -296,13 +296,62 @@
       "start": "2026-12-04T17:02:54"
     },
     "DayZServer_X1_x64_2026-12-04_19-02-04.ADM": {
-      "bytes": 1888,
-      "end": "2026-12-04T19:42:50",
+      "bytes": 26615,
+      "end": "2026-12-05T00:10:00",
       "start": "2026-12-04T19:02:04"
+    },
+    "DayZServer_X1_x64_2026-12-05_01-06-11.ADM": {
+      "bytes": 124,
+      "end": "2026-12-05T01:06:11",
+      "start": "2026-12-05T01:06:11"
+    },
+    "DayZServer_X1_x64_2026-12-05_05-05-02.ADM": {
+      "bytes": 124,
+      "end": "2026-12-05T05:05:02",
+      "start": "2026-12-05T05:05:02"
     }
   },
   "mission": "dayzOffline.nasdara",
   "players": {
+    "0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0": {
+      "alive_seconds": 6235,
+      "clean_logout": true,
+      "deaths": [
+        {
+          "alive_seconds": 1145,
+          "at": "2026-12-04T21:59:08",
+          "cause": "[HP: 0] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)",
+          "name": "Lokimotive76"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-04T21:59:08",
+          "cause": "killed by an infected",
+          "name": "Lokimotive76"
+        },
+        {
+          "alive_seconds": 8,
+          "at": "2026-12-04T21:59:16",
+          "cause": "is unconscious",
+          "name": "Lokimotive76"
+        },
+        {
+          "alive_seconds": 7,
+          "at": "2026-12-04T21:59:23",
+          "cause": "is choosing to respawn",
+          "name": "Lokimotive76"
+        }
+      ],
+      "last_pos": [
+        6202.7,
+        11941.5,
+        279.0
+      ],
+      "last_seen": "2026-12-04T23:43:18",
+      "name": "Lokimotive76",
+      "resets": [],
+      "since": "2026-12-04T21:59:23"
+    },
     "62C07C2EC81C623CC3FC982133F6136829199C9D": {
       "alive_seconds": 6651,
       "clean_logout": true,
@@ -373,15 +422,15 @@
       "since": "2026-11-26T22:00:19"
     },
     "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
-      "alive_seconds": 89080,
-      "clean_logout": false,
+      "alive_seconds": 105110,
+      "clean_logout": true,
       "deaths": [],
       "last_pos": [
-        4304.8,
-        12936.9,
-        351.0
+        7642.1,
+        5748.1,
+        192.3
       ],
-      "last_seen": "2026-12-04T19:42:50",
+      "last_seen": "2026-12-05T00:10:00",
       "name": "KJM52",
       "resets": [
         {
