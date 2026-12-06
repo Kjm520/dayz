@@ -351,9 +351,24 @@
       "start": "2026-12-06T01:06:09"
     },
     "DayZServer_X1_x64_2026-12-06_05-04-57.ADM": {
-      "bytes": 124,
-      "end": "2026-12-06T05:04:57",
+      "bytes": 779,
+      "end": "2026-12-06T08:31:29",
       "start": "2026-12-06T05:04:57"
+    },
+    "DayZServer_X1_x64_2026-12-06_09-10-52.ADM": {
+      "bytes": 124,
+      "end": "2026-12-06T09:10:52",
+      "start": "2026-12-06T09:10:52"
+    },
+    "DayZServer_X1_x64_2026-12-06_12-15-57.ADM": {
+      "bytes": 124,
+      "end": "2026-12-06T12:15:57",
+      "start": "2026-12-06T12:15:57"
+    },
+    "DayZServer_X1_x64_2026-12-06_13-02-13.ADM": {
+      "bytes": 1717,
+      "end": "2026-12-06T13:28:36",
+      "start": "2026-12-06T13:02:13"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -518,6 +533,20 @@
       "name": "loneRonin882282",
       "resets": [],
       "since": "2026-12-05T12:13:55"
+    },
+    "EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06": {
+      "alive_seconds": 264,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5063.6,
+        13083.5,
+        275.1
+      ],
+      "last_seen": "2026-12-06T13:28:36",
+      "name": "ReverendFox3005",
+      "resets": [],
+      "since": "2026-12-06T08:28:31"
     }
   },
   "since": null
