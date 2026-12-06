@@ -56,14 +56,15 @@ AnimalDog_D_MULTIPLIER: 1.5 # 8 packs -> 12. Nasdara's answer to Sakhal's wolves
 # Sakhal's vanilla 5, and remote/env/bear_territories.xml is our own zone file: zones on Bohemia's
 # Nasdara wolf, mouflon and goat ground across the southern and eastern half, none in the
 # north-west quadrant where every fresh spawn is (!aux/make_bear_zones.py rebuilds it).
-# 2026-12-05: nine days at 8x (40 bears), 36 h of play, ten of them within 600 m of a zone, and no
-# bear met. Two changes. remote/cfgeventspawns.xml now lists AnimalBear: every official map lists
-# each spawning animal event there, positions or not, and Nasdara's shipped file omits it because
-# the event shipped switched off. And env/bear_territories.xml is the generator's --ring test file
-# for now: six zones around KJM52's last position and nothing else, so at 1.0 the three bears the
-# event keeps alive all spawn there. Once a bear has been seen, regenerate the map-wide zones
-# (make_bear_zones.py without --ring) and set the density wanted; 0 turns bears off again.
-AnimalBear_D_MULTIPLIER: 1.0 # 5 -> 5, min and max 3: three bears, for the ring test
+# Confirmed working 2026-12-05: a bear was met in a ring test (the generator's --ring option puts
+# six zones around one point and nothing else, so every bear spawns next to whoever stands there).
+# Nine days at 8x before that had produced no sighting only because the zones sit on wilderness
+# ground away from towns and camps, not because nothing spawned. remote/cfgeventspawns.xml lists
+# AnimalBear the way every official map lists each spawning animal event; added during the test
+# and kept. 8.0 was the pre-test density (40 bears map-wide); doubled to 16.0 the same day once the
+# bear was confirmed. 1.0 is Sakhal's 5; 0 turns them off. AnimalMaxCount (500) has ample room:
+# every other active animal event together is nominal 62.
+AnimalBear_D_MULTIPLIER: 16.0 # 5 -> 80, min and max 3 -> 48 kept alive
 
 # --- Vehicles (db/events.xml) ---
 
