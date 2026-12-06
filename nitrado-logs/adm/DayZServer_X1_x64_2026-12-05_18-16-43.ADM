@@ -1,0 +1,51 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-05 at 18:16:43
+18:18:54 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE) is connecting
+18:19:05 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7648.1, 5748.0, 198.9>) is connected
+18:20:15 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7644.5, 5749.5, 196.3>)[HP: 99.9958] hit by FallDamageHealth
+18:22:35 | ##### PlayerList log: 1 players
+18:22:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7748.2, 5814.4, 195.0>)
+18:22:35 | #####
+18:27:35 | ##### PlayerList log: 1 players
+18:27:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7858.7, 6012.6, 221.3>)
+18:27:35 | #####
+18:30:40 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7867.9, 6005.7, 217.4>)[HP: 99.9995] hit by FallDamageHealth
+18:32:35 | ##### PlayerList log: 1 players
+18:32:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7900.5, 5871.8, 216.2>)
+18:32:35 | #####
+18:37:35 | ##### PlayerList log: 1 players
+18:37:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7663.4, 5633.7, 196.6>)
+18:37:35 | #####
+18:42:35 | ##### PlayerList log: 1 players
+18:42:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7647.1, 5751.0, 196.9>)
+18:42:35 | #####
+18:45:15 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7650.7, 5758.0, 192.0>)[HP: 99.993] hit by FallDamageHealth
+18:45:32 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7650.9, 5774.2, 192.2>) packed Medium Tent with Hands 
+18:47:33 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7650.4, 5758.1, 192.0>)[HP: 99.989] hit by FallDamageHealth
+18:47:35 | ##### PlayerList log: 1 players
+18:47:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7650.2, 5764.4, 192.0>)
+18:47:35 | #####
+18:48:16 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7657.3, 5770.3, 192.6>) placed Medium Tent<MediumTent_Orange>
+18:48:44 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0) is connecting
+18:49:02 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7654.7, 5771.9, 192.2>) packed Medium Tent with Hands 
+18:49:05 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6135.6, 11852.6, 282.2>) is connected
+18:49:43 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7656.6, 5770.3, 192.5>) placed Medium Tent<MediumTent_Orange>
+18:52:35 | ##### PlayerList log: 2 players
+18:52:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7647.2, 5757.0, 192.0>)
+18:52:35 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6102.8, 11824, 277.8>)
+18:52:35 | #####
+18:54:29 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6076.8, 11822.1, 278.7>)[HP: 93.2] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+18:54:39 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7641.6, 5753.1, 191.9>) placed Fence Kit<FenceKit>
+18:55:50 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6073.9, 11762.7, 277.9>)[HP: 95.6368] hit by Infected into LeftArm(18) for 0 damage (Dummy_Light)
+18:55:59 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6074.2, 11761.9, 277.9>)[HP: 95.9076] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+18:57:29 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7641.1, 5752.7, 191.8>)Built base on Fence with Pickaxe
+18:57:35 | ##### PlayerList log: 2 players
+18:57:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7641.0, 5753.9, 191.8>)
+18:57:35 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6052.4, 11689.6, 276.4>)
+18:57:35 | #####
+18:59:09 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7641.2, 5751.8, 191.8>)Built wall_base_down on Fence with Meat Tenderizer
+19:00:16 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7640.8, 5751.6, 191.8>)Built wall_base_up on Fence with Meat Tenderizer
+19:00:35 | Player "KJM52" (id=B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE pos=<7645.1, 5750.3, 192.3>) has been disconnected
+19:00:35 | Player "Lokimotive76" (id=0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0 pos=<6074.2, 11442.1, 275.2>) has been disconnected

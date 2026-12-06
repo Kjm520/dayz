@@ -316,15 +316,40 @@
       "start": "2026-12-05T09:11:26"
     },
     "DayZServer_X1_x64_2026-12-05_13-01-52.ADM": {
-      "bytes": 1341,
-      "end": "2026-12-05T15:22:36",
+      "bytes": 6844,
+      "end": "2026-12-05T17:01:56",
       "start": "2026-12-05T13:01:52"
+    },
+    "DayZServer_X1_x64_2026-12-05_17-03-31.ADM": {
+      "bytes": 1808,
+      "end": "2026-12-05T17:44:14",
+      "start": "2026-12-05T17:03:31"
+    },
+    "DayZServer_X1_x64_2026-12-05_17-45-42.ADM": {
+      "bytes": 1385,
+      "end": "2026-12-05T18:11:55",
+      "start": "2026-12-05T17:45:42"
+    },
+    "DayZServer_X1_x64_2026-12-05_18-16-43.ADM": {
+      "bytes": 4466,
+      "end": "2026-12-05T19:00:35",
+      "start": "2026-12-05T18:16:43"
+    },
+    "DayZServer_X1_x64_2026-12-05_19-02-06.ADM": {
+      "bytes": 7756,
+      "end": "2026-12-05T19:49:20",
+      "start": "2026-12-05T19:02:06"
+    },
+    "DayZServer_X1_x64_2026-12-05_19-54-50.ADM": {
+      "bytes": 2865,
+      "end": "2026-12-05T21:08:04",
+      "start": "2026-12-05T19:54:50"
     }
   },
   "mission": "dayzOffline.nasdara",
   "players": {
     "0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0": {
-      "alive_seconds": 7982,
+      "alive_seconds": 12890,
       "clean_logout": true,
       "deaths": [
         {
@@ -353,11 +378,11 @@
         }
       ],
       "last_pos": [
-        6135.6,
-        11852.6,
-        282.2
+        7831.1,
+        9520.7,
+        242.6
       ],
-      "last_seen": "2026-12-05T07:25:19",
+      "last_seen": "2026-12-05T20:57:19",
       "name": "Lokimotive76",
       "resets": [],
       "since": "2026-12-04T21:59:23"
@@ -432,15 +457,15 @@
       "since": "2026-11-26T22:00:19"
     },
     "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
-      "alive_seconds": 105844,
-      "clean_logout": false,
+      "alive_seconds": 120517,
+      "clean_logout": true,
       "deaths": [],
       "last_pos": [
-        7645.0,
-        5741.8,
-        191.9
+        7648.4,
+        5743.9,
+        195.8
       ],
-      "last_seen": "2026-12-05T15:22:36",
+      "last_seen": "2026-12-05T19:49:20",
       "name": "KJM52",
       "resets": [
         {
