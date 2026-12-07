@@ -1,0 +1,79 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-06 at 17:02:50
+17:40:36 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6) is connecting
+17:40:49 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7398.2, 13438.8, 328.7>) is connected
+17:43:32 | ##### PlayerList log: 1 players
+17:43:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7366.1, 13272.7, 301>)
+17:43:32 | #####
+17:44:16 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7345.7, 13221.1, 296.1>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+17:44:18 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7345.7, 13222.1, 296.1>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+17:44:19 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7345.6, 13222.9, 296.1>)[HP: 98.5375] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+17:44:20 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7345.5, 13223.7, 296.1>)[HP: 98.6278] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+17:48:32 | ##### PlayerList log: 1 players
+17:48:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7405.7, 13165, 295.8>)
+17:48:32 | #####
+17:49:22 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7359.7, 13185.5, 295.9>)[HP: 99.35] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+17:49:27 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7358.3, 13185.2, 296.4>)[HP: 98.8808] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+17:53:32 | ##### PlayerList log: 1 players
+17:53:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7301.4, 13209.3, 297.0>)
+17:53:32 | #####
+17:55:26 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7265.2, 13171.5, 295.6>)[HP: 99.35] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+17:58:32 | ##### PlayerList log: 1 players
+17:58:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7241.5, 13181.9, 294.6>)
+17:58:32 | #####
+18:01:15 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6989.3, 12947.2, 254.8>)[HP: 93.2] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+18:03:32 | ##### PlayerList log: 1 players
+18:03:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6937.9, 12945.5, 255.1>)
+18:03:32 | #####
+18:03:33 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6938.1, 12945.4, 255.1>)[HP: 96.7011] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+18:08:32 | ##### PlayerList log: 1 players
+18:08:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6637.0, 12914.4, 259.3>)
+18:08:32 | #####
+18:09:11 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6633.6, 12920.4, 258.6>)[HP: 99.9922] hit by FallDamageHealth
+18:13:32 | ##### PlayerList log: 1 players
+18:13:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6534.7, 12930.5, 263.0>)
+18:13:32 | #####
+18:15:29 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3) is connecting
+18:15:38 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<8125.2, 13417.4, 331.6>) is connected
+18:16:33 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<7940.8, 13412.4, 303.0>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+18:18:32 | ##### PlayerList log: 2 players
+18:18:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6464.9, 12929.6, 260.9>)
+18:18:32 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<7859.3, 13370.2, 297.9>)
+18:18:32 | #####
+18:18:57 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6469.5, 12898.5, 260.2>)[HP: 98.5375] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+18:19:01 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6467.9, 12898.7, 260.3>)[HP: 91.9182] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+18:19:04 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<7839.8, 13380.1, 300.4>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+18:19:08 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6464.3, 12900.2, 260.4>)[HP: 91.4483] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+18:19:10 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6464.7, 12901.1, 260.4>)[HP: 90.7983] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+18:19:11 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6464.5, 12900.8, 260.4>)[HP: 85.6887] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+18:20:07 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<7674.6, 13387.2, 320.9>) performed EmoteSitA
+18:20:10 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<7674.8, 13387.3, 321.0>) has been disconnected
+18:21:19 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6543.0, 12844.2, 258.7>)[HP: 88.7592] hit by FallDamageHealth
+18:22:04 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6557.9, 12816, 258.5>)[HP: 90.005] hit by FallDamageHealth
+18:22:59 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6604.1, 12802.3, 259.1>)[HP: 91.4553] hit by FallDamageHealth
+18:23:32 | ##### PlayerList log: 1 players
+18:23:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6600.1, 12830, 258.8>)
+18:23:32 | #####
+18:27:25 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6575.8, 12880.3, 258.4>)[HP: 98.2563] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+18:28:32 | ##### PlayerList log: 1 players
+18:28:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6611.2, 12897.6, 277.9>)
+18:28:32 | #####
+18:33:32 | ##### PlayerList log: 1 players
+18:33:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6363.1, 12787.6, 289.2>)
+18:33:32 | #####
+18:38:32 | ##### PlayerList log: 1 players
+18:38:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6334.1, 12758.4, 288.6>)
+18:38:32 | #####
+18:43:32 | ##### PlayerList log: 1 players
+18:43:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6146.6, 12977.1, 292.7>)
+18:43:32 | #####
+18:48:32 | ##### PlayerList log: 1 players
+18:48:32 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<5843.7, 12807.9, 343.5>)
+18:48:32 | #####
+18:49:46 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<5847.7, 12804.7, 343.5>) performed EmoteSitA
+18:49:49 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<5847.4, 12804.8, 343.5>) has been disconnected
+18:59:15 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3) is connecting
+18:59:24 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<7674.8, 13387.3, 321.0>) is connected
+19:00:25 | Player "KingSioux82" (id=3964031D67CDD6E6FA9B33FC3B41297711C41BD3 pos=<7460.4, 13284.2, 305.8>) has been disconnected

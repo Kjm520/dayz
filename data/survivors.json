@@ -369,6 +369,16 @@
       "bytes": 1717,
       "end": "2026-12-06T13:28:36",
       "start": "2026-12-06T13:02:13"
+    },
+    "DayZServer_X1_x64_2026-12-06_17-02-50.ADM": {
+      "bytes": 7469,
+      "end": "2026-12-06T19:00:25",
+      "start": "2026-12-06T17:02:50"
+    },
+    "DayZServer_X1_x64_2026-12-06_19-01-44.ADM": {
+      "bytes": 124,
+      "end": "2026-12-06T19:01:44",
+      "start": "2026-12-06T19:01:44"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -411,6 +421,20 @@
       "name": "Lokimotive76",
       "resets": [],
       "since": "2026-12-04T21:59:23"
+    },
+    "3964031D67CDD6E6FA9B33FC3B41297711C41BD3": {
+      "alive_seconds": 333,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        7460.4,
+        13284.2,
+        305.8
+      ],
+      "last_seen": "2026-12-06T19:00:25",
+      "name": "KingSioux82",
+      "resets": [],
+      "since": "2026-12-06T18:15:29"
     },
     "62C07C2EC81C623CC3FC982133F6136829199C9D": {
       "alive_seconds": 6651,
@@ -519,6 +543,20 @@
         }
       ],
       "since": "2026-11-22T14:17:31"
+    },
+    "B0E3FFDD931EDE24C56279EB3E053BB69331DCF6": {
+      "alive_seconds": 4140,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5847.4,
+        12804.8,
+        343.5
+      ],
+      "last_seen": "2026-12-06T18:49:49",
+      "name": "PrinceTsun",
+      "resets": [],
+      "since": "2026-12-06T17:40:36"
     },
     "C96863EA7EB85CAD5588213792DC51D21A5D187D": {
       "alive_seconds": 2777,
