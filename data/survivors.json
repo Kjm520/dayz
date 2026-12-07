@@ -379,6 +379,21 @@
       "bytes": 124,
       "end": "2026-12-06T19:01:44",
       "start": "2026-12-06T19:01:44"
+    },
+    "DayZServer_X1_x64_2026-12-07_01-06-11.ADM": {
+      "bytes": 6036,
+      "end": "2026-12-07T04:10:59",
+      "start": "2026-12-07T01:06:11"
+    },
+    "DayZServer_X1_x64_2026-12-07_05-05-25.ADM": {
+      "bytes": 752,
+      "end": "2026-12-07T06:32:32",
+      "start": "2026-12-07T05:05:25"
+    },
+    "DayZServer_X1_x64_2026-12-07_09-10-59.ADM": {
+      "bytes": 124,
+      "end": "2026-12-07T09:10:59",
+      "start": "2026-12-07T09:10:59"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -505,6 +520,20 @@
       ],
       "since": "2026-11-26T22:00:19"
     },
+    "8787FF87E2019B1E4442EC9F8DB3A99014415566": {
+      "alive_seconds": 107,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5604.1,
+        13728.3,
+        283.7
+      ],
+      "last_seen": "2026-12-07T06:32:32",
+      "name": "ragnar4076",
+      "resets": [],
+      "since": "2026-12-07T06:30:16"
+    },
     "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
       "alive_seconds": 120517,
       "clean_logout": true,
@@ -545,15 +574,15 @@
       "since": "2026-11-22T14:17:31"
     },
     "B0E3FFDD931EDE24C56279EB3E053BB69331DCF6": {
-      "alive_seconds": 4140,
+      "alive_seconds": 10406,
       "clean_logout": true,
       "deaths": [],
       "last_pos": [
-        5847.4,
-        12804.8,
-        343.5
+        6437.6,
+        10153.1,
+        250.2
       ],
-      "last_seen": "2026-12-06T18:49:49",
+      "last_seen": "2026-12-07T04:10:59",
       "name": "PrinceTsun",
       "resets": [],
       "since": "2026-12-06T17:40:36"
