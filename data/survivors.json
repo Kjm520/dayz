@@ -394,6 +394,21 @@
       "bytes": 124,
       "end": "2026-12-07T09:10:59",
       "start": "2026-12-07T09:10:59"
+    },
+    "DayZServer_X1_x64_2026-12-07_13-02-18.ADM": {
+      "bytes": 124,
+      "end": "2026-12-07T13:02:18",
+      "start": "2026-12-07T13:02:18"
+    },
+    "DayZServer_X1_x64_2026-12-07_17-02-53.ADM": {
+      "bytes": 124,
+      "end": "2026-12-07T17:02:53",
+      "start": "2026-12-07T17:02:53"
+    },
+    "DayZServer_X1_x64_2026-12-07_19-02-07.ADM": {
+      "bytes": 14831,
+      "end": "2026-12-07T23:32:25",
+      "start": "2026-12-07T19:02:07"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -478,6 +493,20 @@
       "name": "CoS Shadow",
       "resets": [],
       "since": "2026-11-30T16:15:47"
+    },
+    "70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA": {
+      "alive_seconds": 7200,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5781.5,
+        12711.3,
+        307.6
+      ],
+      "last_seen": "2026-12-07T23:32:25",
+      "name": "EXHUME xx",
+      "resets": [],
+      "since": "2026-12-07T21:30:20"
     },
     "784E0944FFA10F20555F932723006D7924930337": {
       "alive_seconds": 12,
@@ -574,15 +603,15 @@
       "since": "2026-11-22T14:17:31"
     },
     "B0E3FFDD931EDE24C56279EB3E053BB69331DCF6": {
-      "alive_seconds": 10406,
+      "alive_seconds": 12802,
       "clean_logout": true,
       "deaths": [],
       "last_pos": [
-        6437.6,
-        10153.1,
-        250.2
+        7915.8,
+        10540.1,
+        235.8
       ],
-      "last_seen": "2026-12-07T04:10:59",
+      "last_seen": "2026-12-07T23:10:55",
       "name": "PrinceTsun",
       "resets": [],
       "since": "2026-12-06T17:40:36"
