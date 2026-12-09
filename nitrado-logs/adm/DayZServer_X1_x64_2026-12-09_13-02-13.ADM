@@ -1,0 +1,55 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-09 at 13:02:13
+13:19:32 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25) is connecting
+13:19:43 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<8125.2, 13367.4, 319.3>) is connected
+13:23:02 | ##### PlayerList log: 1 players
+13:23:02 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7551.9, 13199.1, 302.0>)
+13:23:02 | #####
+13:23:53 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7375.9, 13145.1, 295.2>)[HP: 98.5375] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+13:23:54 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7375.5, 13144.1, 295.1>)[HP: 98.6275] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+13:23:56 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7376.3, 13142, 295.0>)[HP: 96.715] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+13:24:00 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7375.6, 13143.7, 295.1>)[HP: 96.8954] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+13:24:03 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7378.9, 13142.2, 295.2>)[HP: 95.5235] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+13:24:07 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7383.6, 13139.6, 295.2>)[HP: 93.7015] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+13:24:08 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7383.6, 13139.6, 295.2>)[HP: 92.239] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+13:24:11 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7384.9, 13140.2, 295.3>)[HP: 85.8291] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+13:24:13 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7383.4, 13139.9, 295.2>)[HP: 77.4192] hit by Infected into Torso(1) for 8.5 damage (MeleeInfectedLong)
+13:24:14 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7381.7, 13140.2, 295.2>)[HP: 77.5092] hit by Infected into LeftArm(18) for 0 damage (Dummy_Light)
+13:24:16 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7379.7, 13139.4, 295.0>)[HP: 71.0092] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+13:24:17 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7378.1, 13139.7, 295>)[HP: 71.0092] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+13:24:19 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7375.2, 13140.2, 294.9>)[HP: 70.4492] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+13:24:19 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7375.3, 13140.2, 294.9>)[HP: 70.4492] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+13:24:20 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7374.4, 13140.2, 294.9>)[HP: 63.9492] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+13:24:21 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7373.8, 13141.5, 294.9>)[HP: 64.0393] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+13:24:22 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7373.2, 13142.1, 295.0>)[HP: 57.5393] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+13:24:25 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7371.9, 13144.2, 295.1>)[HP: 56.7794] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+13:24:27 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7372.5, 13143.2, 295.0>)[HP: 55.4074] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+13:24:28 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7372.7, 13143.5, 295.1>)[HP: 53.9449] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+13:24:28 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7372.9, 13143.3, 295.0>) is unconscious
+13:24:58 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7371.8, 13144, 295.1>) regained consciousness
+13:26:23 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7368.5, 13163.3, 296.7>)[HP: 56.3434] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+13:26:23 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7368.5, 13163.3, 296.7>)[HP: 55.6934] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+13:26:23 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7368.5, 13163.3, 296.7>)[HP: 55.0434] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+13:28:02 | ##### PlayerList log: 1 players
+13:28:02 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7368.3, 13164.7, 295.6>)
+13:28:02 | #####
+13:33:02 | ##### PlayerList log: 1 players
+13:33:02 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7366.1, 13222.9, 295.7>)
+13:33:02 | #####
+13:33:43 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<7261.4, 13182.8, 296.0>)[HP: 65.1936] hit by Infected into RightArm(17) for 6.175 damage (MeleeInfected)
+13:38:02 | ##### PlayerList log: 1 players
+13:38:02 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6606.7, 13246.7, 280.8>)
+13:38:02 | #####
+13:38:05 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6592.7, 13234.4, 277.4>)[HP: 71.7692] hit by FallDamageHealth
+13:38:55 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6457.5, 13029.5, 258.8>)[HP: 73.0918] hit by Infected into LeftArm(18) for 0 damage (Dummy_Light)
+13:43:02 | ##### PlayerList log: 1 players
+13:43:02 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6533.6, 12795.6, 259.4>)
+13:43:02 | #####
+13:44:06 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6297.1, 12931, 264.8>) performed EmoteSuicide with HuntingKnife
+13:44:15 | Player "ld4killer" (DEAD) (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6297.1, 12931, 264.8>) died. Stats> Water: 1554.07 Energy: 1219.08 Bleed sources: 1
+13:44:15 | Player "ld4killer" (DEAD) (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6297.1, 12931, 264.8>) committed suicide
+13:44:22 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6848.0, 13712.1, 372.6>) is connected
+13:44:32 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6846.4, 13707.2, 370.5>) performed EmoteSitA
+13:44:35 | Player "ld4killer" (id=AD33FB05108782AD5BFAB0068E16CBDC38CBBA25 pos=<6846.5, 13707.3, 370.6>) has been disconnected

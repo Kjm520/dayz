@@ -439,6 +439,26 @@
       "bytes": 124,
       "end": "2026-12-08T19:02:07",
       "start": "2026-12-08T19:02:07"
+    },
+    "DayZServer_X1_x64_2026-12-09_01-06-14.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T01:06:14",
+      "start": "2026-12-09T01:06:14"
+    },
+    "DayZServer_X1_x64_2026-12-09_05-04-55.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T05:04:55",
+      "start": "2026-12-09T05:04:55"
+    },
+    "DayZServer_X1_x64_2026-12-09_09-10-52.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T09:10:52",
+      "start": "2026-12-09T09:10:52"
+    },
+    "DayZServer_X1_x64_2026-12-09_13-02-13.ADM": {
+      "bytes": 6879,
+      "end": "2026-12-09T13:44:35",
+      "start": "2026-12-09T13:02:13"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -592,6 +612,33 @@
       "name": "ragnar4076",
       "resets": [],
       "since": "2026-12-07T06:30:16"
+    },
+    "AD33FB05108782AD5BFAB0068E16CBDC38CBBA25": {
+      "alive_seconds": 20,
+      "clean_logout": true,
+      "deaths": [
+        {
+          "alive_seconds": 1472,
+          "at": "2026-12-09T13:44:15",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T13:44:15",
+          "cause": "committed suicide",
+          "name": "ld4killer"
+        }
+      ],
+      "last_pos": [
+        6846.5,
+        13707.3,
+        370.6
+      ],
+      "last_seen": "2026-12-09T13:44:35",
+      "name": "ld4killer",
+      "resets": [],
+      "since": "2026-12-09T13:44:15"
     },
     "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
       "alive_seconds": 120517,
