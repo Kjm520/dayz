@@ -459,6 +459,26 @@
       "bytes": 6879,
       "end": "2026-12-09T13:44:35",
       "start": "2026-12-09T13:02:13"
+    },
+    "DayZServer_X1_x64_2026-12-09_17-02-52.ADM": {
+      "bytes": 5788,
+      "end": "2026-12-09T18:23:57",
+      "start": "2026-12-09T17:02:52"
+    },
+    "DayZServer_X1_x64_2026-12-09_19-02-31.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T19:02:31",
+      "start": "2026-12-09T19:02:31"
+    },
+    "DayZServer_X1_x64_2026-12-10_01-06-12.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T01:06:12",
+      "start": "2026-12-10T01:06:12"
+    },
+    "DayZServer_X1_x64_2026-12-10_05-05-26.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T05:05:26",
+      "start": "2026-12-10T05:05:26"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -614,7 +634,7 @@
       "since": "2026-12-07T06:30:16"
     },
     "AD33FB05108782AD5BFAB0068E16CBDC38CBBA25": {
-      "alive_seconds": 20,
+      "alive_seconds": 18,
       "clean_logout": true,
       "deaths": [
         {
@@ -628,17 +648,72 @@
           "at": "2026-12-09T13:44:15",
           "cause": "committed suicide",
           "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 113,
+          "at": "2026-12-09T18:09:58",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T18:09:58",
+          "cause": "committed suicide",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 197,
+          "at": "2026-12-09T18:13:15",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 134,
+          "at": "2026-12-09T18:15:29",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T18:15:29",
+          "cause": "committed suicide",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 381,
+          "at": "2026-12-09T18:23:39",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T18:23:39",
+          "cause": "committed suicide",
+          "name": "ld4killer"
         }
       ],
       "last_pos": [
-        6846.5,
-        13707.3,
-        370.6
+        7873.8,
+        12732.0,
+        249.6
       ],
-      "last_seen": "2026-12-09T13:44:35",
+      "last_seen": "2026-12-09T18:23:57",
       "name": "ld4killer",
-      "resets": [],
-      "since": "2026-12-09T13:44:15"
+      "resets": [
+        {
+          "alive_seconds": 10,
+          "at": "2026-12-09T18:17:18",
+          "from": [
+            7636.7,
+            12536.8
+          ],
+          "to": [
+            6798.0,
+            13662.1
+          ]
+        }
+      ],
+      "since": "2026-12-09T18:23:39"
     },
     "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
       "alive_seconds": 120517,
