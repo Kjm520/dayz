@@ -16,8 +16,20 @@ INFECTED_GLOBAL_D_MULTIPLIER: 3.0
 # Most items an infected can carry. Vanilla is 5 for nearly every type; uncomment to cap it.
 #INFECTED_LOOT_MAX: 2
 
-# Per-event spawn parameters, for reference (edit events.xml directly if needed):
-#   lifetime 3, restock 0, saferadius 100, distanceradius 50, cleanupradius 100
+# Seconds the CE waits before replacing a killed infected (events.xml <restock>, applied to every
+# infected event; vanilla 0 on all of them). At 0 a kill is replaced on the next spawn pass, about a
+# minute later, at any spot of the zone more than the 100 m safe radius from you: clear one end of
+# a town, fight through to the other, and the first end is full again before you walk back through
+# it. 3600 is the first setting (2026-12-07): long enough to clear a town and come back through it,
+# short enough that the RPT shows the refill resume inside one session (ragdoll-init bursts stop
+# after the kills and pick up again an hour later; !aux/spawn_bursts.py). Not yet measured: whether
+# the engine honours it at all for the custom-limit infected events (no official file sets it
+# there), whether the timer is per zone or per event (one cleared Village zone would then hold every
+# Village zone on the map for the hour), and whether a zone that fell asleep behind you (edge beyond
+# ZONE_SPAWN_DIST) still wakes full when you come back, which this delay would not touch. The other
+# per-event parameters stay as shipped: lifetime 3, saferadius 100, distanceradius 50,
+# cleanupradius 100 (edit events.xml directly if needed).
+INFECTED_RESTOCK: 3600 # Default: 0
 
 # Per-type multipliers on top of the global. 1.0 = follow the global.
 # Vanilla misspells the religious zones "InfedctedReligious"; those 31 zones match no

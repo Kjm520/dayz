@@ -7,15 +7,29 @@ The RPT prints "PHYSICS : Initializing ragdoll NONE" once per creature the serve
 creates: infected, but also animals and players, so read a burst against the zones
 listed under it (-v, which must follow the gap) before calling it infected. The CE
 runs a spawn pass every ~57 s; bursts closer than gap_seconds (default 5) merge.
-Use the dist/ zone file so dmin/dmax show the multiplied values the server runs.
+Use the dist/ zone file so dmin/dmax show the multiplied values the server runs; the
+wake distance (ZoneSpawnDist) is read from the db/globals.xml beside it.
 """
 import math
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
 
 rpt_path, adm_path, zones_path = sys.argv[1:4]
 GAP = float(sys.argv[4]) if len(sys.argv) > 4 else 5.0
+
+
+def zone_spawn_dist(zones_path):
+    """ZoneSpawnDist from the mission's db/globals.xml, the distance at which a zone wakes."""
+    path = os.path.join(os.path.dirname(os.path.abspath(zones_path)), os.pardir, "db", "globals.xml")
+    for var in ET.parse(path).getroot().iter("var"):
+        if var.get("name") == "ZoneSpawnDist":
+            return float(var.get("value"))
+    raise SystemExit(f"no ZoneSpawnDist in {path}")
+
+
+WAKE = zone_spawn_dist(zones_path)
 
 RAG = re.compile(r"^\s*(\d+):(\d+):(\d+)\.(\d+)\s+PHYSICS\s+:\s+Initializing ragdoll")
 ADM = re.compile(r'^(\d+):(\d+):(\d+) \| Player "([^"]+)" \(id=\w+ pos=<([-\d.]+), ([-\d.]+), ([-\d.]+)>\)(.*)$')
@@ -132,6 +146,6 @@ for b in bursts:
         if np_ is None or np_[0] > 900:
             continue
         p = np_[1]
-        for d, zname, dmin, dmax, r in zones_near(p[1], p[2], 400):
-            tag = "awake@300" if d - r <= 300 else "300-400  "
+        for d, zname, dmin, dmax, r in zones_near(p[1], p[2], WAKE + 100):
+            tag = "awake@%-4.0f" % WAKE if d - r <= WAKE else "next 100 m"
             print("        %-8s %s  %-22s dmin=%-3d dmax=%-3d r=%-4.0f centre %4.0f m" % (name[:8], tag, zname, dmin, dmax, r, d))

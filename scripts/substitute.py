@@ -19,6 +19,7 @@ Tuning applied per mission, keys looked up in that mission's config:
   * db/events.xml nominal/min/max, Vehicle* events  x VEHICLE_GLOBAL_D_MULTIPLIER  x <Event>_D_MULTIPLIER
   * <Name>_D_ABSOLUTE replaces the group global for that zone/event instead of stacking on
     it, for placed counts that must not follow a density change
+  * db/events.xml restock, Infected* events          = INFECTED_RESTOCK seconds (the delay before a killed infected is replaced)
   * db/events.xml Infected* children lootmin/lootmax capped at INFECTED_LOOT_MAX
   * db/types.xml nominal/min per category            x LOOT_<CATEGORY>_MULTIPLIER (e.g. LOOT_FOOD_MULTIPLIER)
   * db/types.xml restock raised to at least LOOT_RESTOCK_MIN seconds
@@ -197,11 +198,15 @@ def apply_territory_multipliers(path, config):
 
 
 def apply_event_tuning(path, config):
-    """Scale event counts by the multipliers and cap how much loot infected carry."""
+    """Scale event counts by the multipliers, set the infected restock delay, cap how much loot infected carry."""
     if not os.path.exists(path):
         return
     with open(path, "r", encoding="utf-8") as f:
         content = f.read()
+
+    restock = config.get("INFECTED_RESTOCK")
+    if restock is not None:
+        restock = int(restock)
 
     loot_cap = config.get("INFECTED_LOOT_MAX")
     if loot_cap is not None:
@@ -216,6 +221,8 @@ def apply_event_tuning(path, config):
                 lambda t: f"<{t.group(1)}>{scale(int(t.group(2)), multiplier)}</{t.group(1)}>",
                 block,
             )
+        if restock is not None and name.startswith("Infected"):
+            block = re.sub(r"<restock>\d+</restock>", f"<restock>{restock}</restock>", block)
         if loot_cap is not None and name.startswith("Infected"):
             block = re.sub(
                 r'\b(lootmin|lootmax)="(\d+)"',

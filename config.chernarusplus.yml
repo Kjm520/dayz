@@ -27,8 +27,12 @@ INFECTED_GLOBAL_D_MULTIPLIER: 2.0
 # Most items an infected can carry. Vanilla is 5 for nearly every type; uncomment to cap it.
 #INFECTED_LOOT_MAX: 2
 
-# Per-event spawn parameters, for reference (edit events.xml directly if needed):
-#   lifetime 3, restock 0, saferadius 100, distanceradius 50, cleanupradius 100
+# Seconds the CE waits before replacing a killed infected (events.xml <restock>, every infected
+# event; vanilla 0, so a kill is replaced on the next spawn pass and a cleared end of town fills up
+# behind you). 3600 follows Nasdara, where the effect is being measured; config.nasdara.yml has the
+# detail. The other per-event parameters stay as shipped: lifetime 3, saferadius 100,
+# distanceradius 50, cleanupradius 100 (edit events.xml directly if needed).
+INFECTED_RESTOCK: 3600 # Default: 0
 
 # Per-type multipliers on top of the global. 1.0 = follow the global.
 # Every type below has zones in zombie_territories.xml. InfectedArmyDesert and
