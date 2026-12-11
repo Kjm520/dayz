@@ -1,0 +1,147 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-07 at 19:02:07
+21:30:20 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA) is connecting
+21:30:32 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6848.0, 13662.1, 355.0>) is connected
+21:32:50 | ##### PlayerList log: 1 players
+21:32:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6824.9, 13450.7, 306.5>)
+21:32:50 | #####
+21:32:57 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6829.4, 13455.8, 307.2>)[HP: 99.35] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+21:37:08 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6693.2, 12928.5, 256.8>) has been disconnected
+21:37:27 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA) is connecting
+21:37:38 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6693.2, 12928.5, 256.8>) is connected
+21:37:50 | ##### PlayerList log: 1 players
+21:37:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6669.2, 12892.3, 258.6>)
+21:37:50 | #####
+21:40:28 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6578.6, 12833.4, 257.9>)[HP: 100] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+21:40:44 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6607.3, 12815.5, 259.0>)[HP: 99.35] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+21:42:50 | ##### PlayerList log: 1 players
+21:42:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6557.8, 12813.4, 258.6>)
+21:42:50 | #####
+21:47:50 | ##### PlayerList log: 1 players
+21:47:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6348.0, 12779, 288.6>)
+21:47:50 | #####
+21:49:46 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6328.2, 12761.7, 288.5>)[HP: 93.2] hit by Infected into Torso(1) for 6.8 damage (MeleeSoldierInfected)
+21:49:47 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6328.0, 12761.2, 288.5>)[HP: 92.4403] hit by Infected into RightArm(17) for 8.5 damage (MeleeSoldierInfected)
+21:51:48 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6338.1, 12799.8, 288.2>)[HP: 89.2491] hit by Infected into Torso(1) for 6.8 damage (MeleeSoldierInfected)
+21:51:55 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6329.9, 12799.9, 285.9>)[HP: 89.5202] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+21:52:00 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6327.7, 12801.3, 285.8>)[HP: 88.5103] hit by Infected into LeftArm(18) for 11 damage (MeleeSoldierInfectedLong)
+21:52:50 | ##### PlayerList log: 1 players
+21:52:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6405.5, 12902.7, 263.8>)
+21:52:50 | #####
+21:53:14 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6421.1, 12925.6, 262.6>)[HP: 90.6116] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+21:53:16 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6419.5, 12927.8, 262.6>)[HP: 89.7616] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+21:53:18 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6419.3, 12928.4, 262.5>)[HP: 88.9949] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+21:55:15 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6492.4, 12957.3, 259.5>)[HP: 92.1935] hit by FallDamageHealth
+21:55:55 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6499.9, 12954.1, 259.3>)[HP: 93.285] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+21:55:56 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6497.6, 12953.1, 259.4>)[HP: 91.9879] hit by Infected into LeftLeg(8) for 5.525 damage (MeleeInfected)
+21:55:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6497.7, 12952.4, 259.4>)[HP: 86.7879] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+21:57:50 | ##### PlayerList log: 1 players
+21:57:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6520.4, 12953.8, 262.6>)
+21:57:50 | #####
+22:02:50 | ##### PlayerList log: 1 players
+22:02:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6526.7, 12850.6, 258.9>)
+22:02:50 | #####
+22:03:55 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6499.5, 12841.9, 259.3>)[HP: 99.15] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+22:03:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6499.2, 12846.6, 259.3>)[HP: 99.2369] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+22:04:01 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6498, 12847.8, 259.3>)[HP: 99.3236] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+22:04:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6465.8, 12919.4, 260.5>)[HP: 99.15] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+22:05:29 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6476.6, 12925.6, 260.4>)[HP: 99.9965] hit by FallDamageHealth
+22:07:50 | ##### PlayerList log: 1 players
+22:07:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6603.6, 12856.5, 258.8>)
+22:07:50 | #####
+22:10:27 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6650.8, 12894.7, 258.8>)[HP: 97.8339] hit by FallDamageHealth
+22:12:50 | ##### PlayerList log: 1 players
+22:12:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6600.5, 13222.4, 278.1>)
+22:12:50 | #####
+22:13:22 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6589.6, 13275.5, 281.7>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+22:13:29 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6593.7, 13275.4, 281.9>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+22:13:54 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6609.7, 13298.2, 282.3>)[HP: 100] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+22:13:57 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6609.5, 13300.7, 282.5>)[HP: 94.8] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+22:15:33 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6621.5, 13229.6, 280.8>) has been disconnected
+22:15:43 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA) is connecting
+22:15:53 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6621.5, 13229.6, 280.8>) is connected
+22:17:50 | ##### PlayerList log: 1 players
+22:17:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6651.7, 13220.5, 279.5>)
+22:17:50 | #####
+22:22:50 | ##### PlayerList log: 1 players
+22:22:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6186.9, 13322.4, 265.7>)
+22:22:50 | #####
+22:25:33 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6034.5, 13232.1, 281.5>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+22:25:37 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<6034.7, 13233.9, 281.5>)[HP: 98.9] hit by Infected into RightArm(17) for 11 damage (MeleeSoldierInfectedLong)
+22:27:50 | ##### PlayerList log: 1 players
+22:27:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5986.6, 13243.5, 283.4>)
+22:27:50 | #####
+22:30:10 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5928.9, 13135.3, 283.9>)[HP: 100] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+22:30:11 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5929.8, 13132.8, 283.9>)[HP: 98.6188] hit by Infected into RightLeg(3) for 5.525 damage (MeleeInfected)
+22:30:14 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5929.5, 13131.7, 284.0>)[HP: 91.909] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+22:30:47 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6) is connecting
+22:30:59 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6437.6, 10153.1, 250.2>) is connected
+22:32:50 | ##### PlayerList log: 2 players
+22:32:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5823.1, 13039.3, 301.8>)
+22:32:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6459.1, 10226.6, 249.7>)
+22:32:50 | #####
+22:37:50 | ##### PlayerList log: 2 players
+22:37:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5745.8, 13007.7, 300.9>)
+22:37:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6555.1, 10428.4, 249.9>)
+22:37:50 | #####
+22:41:12 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5742.2, 13018.0, 300.2>) has been disconnected
+22:42:04 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA) is connecting
+22:42:15 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5742.2, 13018.0, 300.2>) is connected
+22:42:50 | ##### PlayerList log: 2 players
+22:42:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6676.8, 10378.9, 249.9>)
+22:42:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5746.3, 13020.1, 300.4>)
+22:42:50 | #####
+22:47:50 | ##### PlayerList log: 2 players
+22:47:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6586.8, 10454.1, 249.9>)
+22:47:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5744.8, 13036.7, 300.0>)
+22:47:50 | #####
+22:48:53 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<6640.5, 10472, 249.9>)[HP: 87.3186] hit by Infected into LeftArm(18) for 9 damage (MeleeMummyInfected)
+22:52:50 | ##### PlayerList log: 2 players
+22:52:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7180.2, 10695.1, 249.8>)
+22:52:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5739.7, 13032.4, 300.1>)
+22:52:50 | #####
+22:53:38 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7186.6, 10728.3, 250.0>)[HP: 84.7368] hit by Infected into LeftArm(18) for 7.65 damage (MeleeSoldierInfected)
+22:57:50 | ##### PlayerList log: 2 players
+22:57:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7417.4, 10671.5, 251.7>)
+22:57:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5740.1, 13031.6, 300.1>)
+22:57:50 | #####
+22:58:42 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5752.6, 13043.5, 300.5>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+22:58:43 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5753.6, 13043.4, 300.5>)[HP: 98.1937] hit by Infected into RightLeg(3) for 7.225 damage (MeleeInfectedLong)
+22:58:44 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5752.9, 13043.3, 300.5>)[HP: 96.9027] hit by Infected into LeftLeg(8) for 5.525 damage (MeleeInfected)
+22:58:46 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5753.0, 13043.4, 300.5>)[HP: 96.0527] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+23:02:50 | ##### PlayerList log: 2 players
+23:02:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7625.2, 10720.8, 249.9>)
+23:02:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5739.8, 13032.2, 300.1>)
+23:02:50 | #####
+23:05:33 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5641.3, 12985.8, 298.3>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+23:05:34 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5642.9, 12988.2, 298.4>)[HP: 100] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+23:05:35 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5643.0, 12988.2, 298.4>)[HP: 98.1937] hit by Infected into RightLeg(3) for 7.225 damage (MeleeInfectedLong)
+23:05:37 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5643.8, 12988.7, 298.4>)[HP: 97.4331] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+23:07:50 | ##### PlayerList log: 2 players
+23:07:50 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7770.2, 10629.8, 246.7>)
+23:07:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5596.2, 12906.7, 298.4>)
+23:07:50 | #####
+23:09:37 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7917.3, 10552.3, 235.6>) is unconscious
+23:09:49 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7916.5, 10552.5, 235.6>) regained consciousness
+23:10:19 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7923.9, 10549, 236.1>) performed EmoteSitB
+23:10:52 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7916, 10540, 235.8>) performed EmoteSitA
+23:10:55 | Player "PrinceTsun" (id=B0E3FFDD931EDE24C56279EB3E053BB69331DCF6 pos=<7915.8, 10540.1, 235.8>) has been disconnected
+23:11:23 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5691.7, 12780.1, 302.5>)[HP: 99.4832] hit by FallDamageHealth
+23:12:49 | ##### PlayerList log: 1 players
+23:12:49 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5703.8, 12772.5, 303.4>)
+23:12:49 | #####
+23:17:49 | ##### PlayerList log: 1 players
+23:17:49 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5690.9, 12674.2, 306.3>)
+23:17:49 | #####
+23:19:34 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5695.5, 12665.4, 303.1>)[HP: 98.1937] hit by Infected into LeftLeg(8) for 7.225 damage (MeleeInfectedLong)
+23:22:49 | ##### PlayerList log: 1 players
+23:22:49 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5720.2, 12633.2, 303.0>)
+23:22:49 | #####
+23:27:49 | ##### PlayerList log: 1 players
+23:27:49 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5786.4, 12679.5, 303.6>)
+23:27:49 | #####
+23:31:42 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5797.1, 12683.5, 303.6>)[HP: 98.4986] hit by FallDamageHealth
+23:32:21 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5781.6, 12711.5, 307.6>) performed EmoteSitA with Izh43Shotgun
+23:32:25 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5781.5, 12711.3, 307.6>) has been disconnected

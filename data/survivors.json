@@ -316,15 +316,195 @@
       "start": "2026-12-05T09:11:26"
     },
     "DayZServer_X1_x64_2026-12-05_13-01-52.ADM": {
-      "bytes": 1341,
-      "end": "2026-12-05T15:22:36",
+      "bytes": 6844,
+      "end": "2026-12-05T17:01:56",
       "start": "2026-12-05T13:01:52"
+    },
+    "DayZServer_X1_x64_2026-12-05_17-03-31.ADM": {
+      "bytes": 1808,
+      "end": "2026-12-05T17:44:14",
+      "start": "2026-12-05T17:03:31"
+    },
+    "DayZServer_X1_x64_2026-12-05_17-45-42.ADM": {
+      "bytes": 1385,
+      "end": "2026-12-05T18:11:55",
+      "start": "2026-12-05T17:45:42"
+    },
+    "DayZServer_X1_x64_2026-12-05_18-16-43.ADM": {
+      "bytes": 4466,
+      "end": "2026-12-05T19:00:35",
+      "start": "2026-12-05T18:16:43"
+    },
+    "DayZServer_X1_x64_2026-12-05_19-02-06.ADM": {
+      "bytes": 7756,
+      "end": "2026-12-05T19:49:20",
+      "start": "2026-12-05T19:02:06"
+    },
+    "DayZServer_X1_x64_2026-12-05_19-54-50.ADM": {
+      "bytes": 2865,
+      "end": "2026-12-05T21:08:04",
+      "start": "2026-12-05T19:54:50"
+    },
+    "DayZServer_X1_x64_2026-12-06_01-06-09.ADM": {
+      "bytes": 124,
+      "end": "2026-12-06T01:06:09",
+      "start": "2026-12-06T01:06:09"
+    },
+    "DayZServer_X1_x64_2026-12-06_05-04-57.ADM": {
+      "bytes": 779,
+      "end": "2026-12-06T08:31:29",
+      "start": "2026-12-06T05:04:57"
+    },
+    "DayZServer_X1_x64_2026-12-06_09-10-52.ADM": {
+      "bytes": 124,
+      "end": "2026-12-06T09:10:52",
+      "start": "2026-12-06T09:10:52"
+    },
+    "DayZServer_X1_x64_2026-12-06_12-15-57.ADM": {
+      "bytes": 124,
+      "end": "2026-12-06T12:15:57",
+      "start": "2026-12-06T12:15:57"
+    },
+    "DayZServer_X1_x64_2026-12-06_13-02-13.ADM": {
+      "bytes": 1717,
+      "end": "2026-12-06T13:28:36",
+      "start": "2026-12-06T13:02:13"
+    },
+    "DayZServer_X1_x64_2026-12-06_17-02-50.ADM": {
+      "bytes": 7469,
+      "end": "2026-12-06T19:00:25",
+      "start": "2026-12-06T17:02:50"
+    },
+    "DayZServer_X1_x64_2026-12-06_19-01-44.ADM": {
+      "bytes": 124,
+      "end": "2026-12-06T19:01:44",
+      "start": "2026-12-06T19:01:44"
+    },
+    "DayZServer_X1_x64_2026-12-07_01-06-11.ADM": {
+      "bytes": 6036,
+      "end": "2026-12-07T04:10:59",
+      "start": "2026-12-07T01:06:11"
+    },
+    "DayZServer_X1_x64_2026-12-07_05-05-25.ADM": {
+      "bytes": 752,
+      "end": "2026-12-07T06:32:32",
+      "start": "2026-12-07T05:05:25"
+    },
+    "DayZServer_X1_x64_2026-12-07_09-10-59.ADM": {
+      "bytes": 124,
+      "end": "2026-12-07T09:10:59",
+      "start": "2026-12-07T09:10:59"
+    },
+    "DayZServer_X1_x64_2026-12-07_13-02-18.ADM": {
+      "bytes": 124,
+      "end": "2026-12-07T13:02:18",
+      "start": "2026-12-07T13:02:18"
+    },
+    "DayZServer_X1_x64_2026-12-07_17-02-53.ADM": {
+      "bytes": 124,
+      "end": "2026-12-07T17:02:53",
+      "start": "2026-12-07T17:02:53"
+    },
+    "DayZServer_X1_x64_2026-12-07_19-02-07.ADM": {
+      "bytes": 14831,
+      "end": "2026-12-07T23:32:25",
+      "start": "2026-12-07T19:02:07"
+    },
+    "DayZServer_X1_x64_2026-12-08_01-06-15.ADM": {
+      "bytes": 124,
+      "end": "2026-12-08T01:06:15",
+      "start": "2026-12-08T01:06:15"
+    },
+    "DayZServer_X1_x64_2026-12-08_05-05-15.ADM": {
+      "bytes": 124,
+      "end": "2026-12-08T05:05:15",
+      "start": "2026-12-08T05:05:15"
+    },
+    "DayZServer_X1_x64_2026-12-08_09-10-52.ADM": {
+      "bytes": 124,
+      "end": "2026-12-08T09:10:52",
+      "start": "2026-12-08T09:10:52"
+    },
+    "DayZServer_X1_x64_2026-12-08_13-01-55.ADM": {
+      "bytes": 124,
+      "end": "2026-12-08T13:01:55",
+      "start": "2026-12-08T13:01:55"
+    },
+    "DayZServer_X1_x64_2026-12-08_17-02-57.ADM": {
+      "bytes": 124,
+      "end": "2026-12-08T17:02:57",
+      "start": "2026-12-08T17:02:57"
+    },
+    "DayZServer_X1_x64_2026-12-08_19-02-07.ADM": {
+      "bytes": 124,
+      "end": "2026-12-08T19:02:07",
+      "start": "2026-12-08T19:02:07"
+    },
+    "DayZServer_X1_x64_2026-12-09_01-06-14.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T01:06:14",
+      "start": "2026-12-09T01:06:14"
+    },
+    "DayZServer_X1_x64_2026-12-09_05-04-55.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T05:04:55",
+      "start": "2026-12-09T05:04:55"
+    },
+    "DayZServer_X1_x64_2026-12-09_09-10-52.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T09:10:52",
+      "start": "2026-12-09T09:10:52"
+    },
+    "DayZServer_X1_x64_2026-12-09_13-02-13.ADM": {
+      "bytes": 6879,
+      "end": "2026-12-09T13:44:35",
+      "start": "2026-12-09T13:02:13"
+    },
+    "DayZServer_X1_x64_2026-12-09_17-02-52.ADM": {
+      "bytes": 5788,
+      "end": "2026-12-09T18:23:57",
+      "start": "2026-12-09T17:02:52"
+    },
+    "DayZServer_X1_x64_2026-12-09_19-02-31.ADM": {
+      "bytes": 124,
+      "end": "2026-12-09T19:02:31",
+      "start": "2026-12-09T19:02:31"
+    },
+    "DayZServer_X1_x64_2026-12-10_01-06-12.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T01:06:12",
+      "start": "2026-12-10T01:06:12"
+    },
+    "DayZServer_X1_x64_2026-12-10_05-05-26.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T05:05:26",
+      "start": "2026-12-10T05:05:26"
+    },
+    "DayZServer_X1_x64_2026-12-10_09-11-00.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T09:11:00",
+      "start": "2026-12-10T09:11:00"
+    },
+    "DayZServer_X1_x64_2026-12-10_13-02-17.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T13:02:17",
+      "start": "2026-12-10T13:02:17"
+    },
+    "DayZServer_X1_x64_2026-12-10_17-03-02.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T17:03:02",
+      "start": "2026-12-10T17:03:02"
+    },
+    "DayZServer_X1_x64_2026-12-10_19-02-19.ADM": {
+      "bytes": 124,
+      "end": "2026-12-10T19:02:19",
+      "start": "2026-12-10T19:02:19"
     }
   },
   "mission": "dayzOffline.nasdara",
   "players": {
     "0172B6DB2ADC0B7FACCC029E24EF42DCBEDB8ED0": {
-      "alive_seconds": 7982,
+      "alive_seconds": 12890,
       "clean_logout": true,
       "deaths": [
         {
@@ -353,14 +533,28 @@
         }
       ],
       "last_pos": [
-        6135.6,
-        11852.6,
-        282.2
+        7831.1,
+        9520.7,
+        242.6
       ],
-      "last_seen": "2026-12-05T07:25:19",
+      "last_seen": "2026-12-05T20:57:19",
       "name": "Lokimotive76",
       "resets": [],
       "since": "2026-12-04T21:59:23"
+    },
+    "3964031D67CDD6E6FA9B33FC3B41297711C41BD3": {
+      "alive_seconds": 333,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        7460.4,
+        13284.2,
+        305.8
+      ],
+      "last_seen": "2026-12-06T19:00:25",
+      "name": "KingSioux82",
+      "resets": [],
+      "since": "2026-12-06T18:15:29"
     },
     "62C07C2EC81C623CC3FC982133F6136829199C9D": {
       "alive_seconds": 6651,
@@ -389,6 +583,20 @@
       "name": "CoS Shadow",
       "resets": [],
       "since": "2026-11-30T16:15:47"
+    },
+    "70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA": {
+      "alive_seconds": 7200,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5781.5,
+        12711.3,
+        307.6
+      ],
+      "last_seen": "2026-12-07T23:32:25",
+      "name": "EXHUME xx",
+      "resets": [],
+      "since": "2026-12-07T21:30:20"
     },
     "784E0944FFA10F20555F932723006D7924930337": {
       "alive_seconds": 12,
@@ -431,16 +639,112 @@
       ],
       "since": "2026-11-26T22:00:19"
     },
-    "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
-      "alive_seconds": 105844,
-      "clean_logout": false,
+    "8787FF87E2019B1E4442EC9F8DB3A99014415566": {
+      "alive_seconds": 107,
+      "clean_logout": true,
       "deaths": [],
       "last_pos": [
-        7645.0,
-        5741.8,
-        191.9
+        5604.1,
+        13728.3,
+        283.7
       ],
-      "last_seen": "2026-12-05T15:22:36",
+      "last_seen": "2026-12-07T06:32:32",
+      "name": "ragnar4076",
+      "resets": [],
+      "since": "2026-12-07T06:30:16"
+    },
+    "AD33FB05108782AD5BFAB0068E16CBDC38CBBA25": {
+      "alive_seconds": 18,
+      "clean_logout": true,
+      "deaths": [
+        {
+          "alive_seconds": 1472,
+          "at": "2026-12-09T13:44:15",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T13:44:15",
+          "cause": "committed suicide",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 113,
+          "at": "2026-12-09T18:09:58",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T18:09:58",
+          "cause": "committed suicide",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 197,
+          "at": "2026-12-09T18:13:15",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 134,
+          "at": "2026-12-09T18:15:29",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T18:15:29",
+          "cause": "committed suicide",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 381,
+          "at": "2026-12-09T18:23:39",
+          "cause": "died",
+          "name": "ld4killer"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-09T18:23:39",
+          "cause": "committed suicide",
+          "name": "ld4killer"
+        }
+      ],
+      "last_pos": [
+        7873.8,
+        12732.0,
+        249.6
+      ],
+      "last_seen": "2026-12-09T18:23:57",
+      "name": "ld4killer",
+      "resets": [
+        {
+          "alive_seconds": 10,
+          "at": "2026-12-09T18:17:18",
+          "from": [
+            7636.7,
+            12536.8
+          ],
+          "to": [
+            6798.0,
+            13662.1
+          ]
+        }
+      ],
+      "since": "2026-12-09T18:23:39"
+    },
+    "B0A1E2114BB8B79200A9B3F7F2A50C0B1373D3EE": {
+      "alive_seconds": 120517,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        7648.4,
+        5743.9,
+        195.8
+      ],
+      "last_seen": "2026-12-05T19:49:20",
       "name": "KJM52",
       "resets": [
         {
@@ -470,6 +774,20 @@
       ],
       "since": "2026-11-22T14:17:31"
     },
+    "B0E3FFDD931EDE24C56279EB3E053BB69331DCF6": {
+      "alive_seconds": 12802,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        7915.8,
+        10540.1,
+        235.8
+      ],
+      "last_seen": "2026-12-07T23:10:55",
+      "name": "PrinceTsun",
+      "resets": [],
+      "since": "2026-12-06T17:40:36"
+    },
     "C96863EA7EB85CAD5588213792DC51D21A5D187D": {
       "alive_seconds": 2777,
       "clean_logout": true,
@@ -483,6 +801,20 @@
       "name": "loneRonin882282",
       "resets": [],
       "since": "2026-12-05T12:13:55"
+    },
+    "EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06": {
+      "alive_seconds": 264,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5063.6,
+        13083.5,
+        275.1
+      ],
+      "last_seen": "2026-12-06T13:28:36",
+      "name": "ReverendFox3005",
+      "resets": [],
+      "since": "2026-12-06T08:28:31"
     }
   },
   "since": null

@@ -1,0 +1,16 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-06 at 13:02:13
+13:25:56 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06) is connecting
+13:26:09 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5149.3, 13230.7, 272.5>) is connected
+13:26:42 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5098.1, 13130.2, 273.8>)[HP: 100] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+13:26:44 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5099.7, 13131.3, 273.8>)[HP: 98.0875] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+13:26:46 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5100.1, 13131.4, 273.8>)[HP: 97.3278] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+13:27:12 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5091.2, 13093.4, 274.4>)[HP: 91.5505] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+13:27:13 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5090.9, 13093.3, 274.4>)[HP: 90.1781] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+13:28:00 | ##### PlayerList log: 1 players
+13:28:00 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5063.9, 13100.2, 274.5>)
+13:28:00 | #####
+13:28:32 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5063.6, 13083.3, 275.0>) performed EmoteSitA
+13:28:36 | Player "ReverendFox3005" (id=EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06 pos=<5063.6, 13083.5, 275.1>) has been disconnected
