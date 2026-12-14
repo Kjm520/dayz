@@ -1,0 +1,150 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-13 at 19:02:12
+20:00:32 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250) is connecting
+20:00:43 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<6273.6, 13540.9, 290.7>) is connected
+20:02:16 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<6046.9, 13272.5, 277.4>) performed EmoteSitA
+20:02:19 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<6047.0, 13272.7, 277.4>) has been disconnected
+20:03:01 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250) is connecting
+20:03:10 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<6047.0, 13272.7, 277.4>) is connected
+20:03:32 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<6039.2, 13256.9, 281.2>)[HP: 99.15] hit by Infected into LeftArm(18) for 8.5 damage (MeleeSoldierInfected)
+20:08:01 | ##### PlayerList log: 1 players
+20:08:01 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5900.9, 13129, 285.0>)
+20:08:01 | #####
+20:11:14 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5821.8, 12918.6, 304.4>)[HP: 99.35] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+20:11:17 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5822, 12918.3, 304.4>)[HP: 97.9777] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+20:11:23 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5820.5, 12919.5, 304.5>)[HP: 97.3082] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+20:13:01 | ##### PlayerList log: 1 players
+20:13:01 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5840.6, 12913.1, 304.5>)
+20:13:01 | #####
+20:13:44 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5863.6, 12917.6, 302.9>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+20:13:47 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5865.9, 12916, 302.8>)[HP: 94.8] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+20:17:34 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5789.5, 12740.3, 305.9>)[HP: 99.9158] hit by FallDamageHealth
+20:17:43 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5783.7, 12735.6, 304.4>)[HP: 98.0875] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+20:18:01 | ##### PlayerList log: 1 players
+20:18:01 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5783.8, 12747.4, 305.4>)
+20:18:01 | #####
+20:18:45 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5728.4, 12773.4, 303.4>)[HP: 94.5876] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+20:18:55 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5729.5, 12777.1, 303.6>)[HP: 89.7243] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+20:19:21 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5671, 12771.2, 302.7>)[HP: 90.3985] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+20:20:21 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5718.3, 12694.3, 303.5>)[HP: 90.1739] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+20:20:23 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5718.7, 12695.4, 303.1>)[HP: 90.2587] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+20:20:25 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5718.6, 12697, 303.1>)[HP: 90.3435] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+20:20:28 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5718.5, 12696.8, 303.1>)[HP: 88.9656] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+20:20:28 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5719.3, 12696.4, 303.1>)[HP: 88.1156] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+20:20:33 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5715.4, 12699.1, 303.1>)[HP: 88.2003] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+20:20:36 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5716.5, 12701, 303.2>)[HP: 87.6352] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+20:20:53 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5719.9, 12706.3, 303.2>)[HP: 88.1438] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+20:20:54 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5719.4, 12708.2, 303.2>)[HP: 88.1438] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+20:20:56 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5718.4, 12706.9, 303.2>)[HP: 87.5789] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+20:20:59 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5717.7, 12706.6, 303.2>)[HP: 85.7511] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+20:20:59 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5717.4, 12707, 303.2>)[HP: 80.5511] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+20:21:03 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5717.1, 12705.3, 303.2>)[HP: 79.9858] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+20:21:05 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5717.7, 12705.6, 303.2>)[HP: 79.4207] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+20:21:07 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5716.9, 12706.3, 303.2>)[HP: 78.6556] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+20:21:08 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5717.0, 12705.8, 303.2>)[HP: 77.1931] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+20:21:09 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5716.5, 12703.8, 303.2>)[HP: 76.5431] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+20:21:10 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5716.7, 12702.1, 303.2>)[HP: 74.7154] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+20:21:11 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5716.1, 12701.8, 303.2>)[HP: 69.5154] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+20:21:12 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5716.1, 12702.1, 303.2>) is unconscious
+20:21:41 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5713.6, 12702.8, 303.1>) regained consciousness
+20:22:16 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5720.6, 12705.7, 303.2>)[HP: 69.1845] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+20:22:17 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5721.5, 12705.2, 303.2>)[HP: 68.6044] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+20:22:23 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5721.6, 12710.9, 303.2>)[HP: 67.2823] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+20:23:01 | ##### PlayerList log: 1 players
+20:23:01 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5723.6, 12695.1, 303.2>)
+20:23:01 | #####
+20:24:43 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5763.9, 12634.9, 303.0>)[HP: 69.8765] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+20:26:30 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5883.8, 12535.7, 302.9>) performed EmoteSitA
+20:26:33 | Player "MadDragon79" (id=0625C46E6BB5619A5E01F368E2738FD20A928250 pos=<5883.8, 12535.5, 302.9>) has been disconnected
+22:38:16 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA) is connecting
+22:38:30 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5781.5, 12711.3, 307.6>) is connected
+22:42:59 | ##### PlayerList log: 1 players
+22:42:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5786.6, 12671.8, 304.4>)
+22:42:59 | #####
+22:47:03 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5672.9, 12635.6, 302.0>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+22:47:04 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5672.2, 12634.5, 302.0>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+22:47:06 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5671.7, 12634.8, 302.0>)[HP: 99.15] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+22:47:59 | ##### PlayerList log: 1 players
+22:47:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5711, 12677.6, 302.7>)
+22:47:59 | #####
+22:51:03 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5737.0, 12848.7, 306.1>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+22:52:59 | ##### PlayerList log: 1 players
+22:52:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5964.9, 12726.3, 305.4>)
+22:52:59 | #####
+22:53:51 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5920.8, 12649.4, 308.3>)[HP: 93.5] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+22:53:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.6, 12648, 308.4>)[HP: 93.0197] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+22:54:00 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.6, 12648, 308.4>)[HP: 91.4793] hit by Infected into RightLeg(3) for 6.5 damage (MeleeInfected)
+22:54:01 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.6, 12648, 308.4>)[HP: 90.8293] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+22:54:03 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.6, 12648, 308.4>)[HP: 88.7882] hit by Infected into RightLeg(3) for 8.5 damage (MeleeInfectedLong)
+22:54:05 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.6, 12648, 308.4>)[HP: 86.6632] hit by Infected into LeftLeg(8) for 8.5 damage (MeleeInfectedLong)
+22:54:07 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.6, 12648, 308.4>)[HP: 86.097] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+22:54:09 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.6, 12648, 308.4>)[HP: 77.6805] hit by Infected into Torso(1) for 8.5 damage (MeleeInfectedLong)
+22:54:11 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.5, 12647.9, 308.4>)[HP: 75.5555] hit by Infected into RightLeg(3) for 8.5 damage (MeleeInfectedLong)
+22:54:12 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.5, 12647.9, 308.4>)[HP: 73.5134] hit by Infected into RightLeg(3) for 8.5 damage (MeleeInfectedLong)
+22:54:14 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.5, 12647.9, 308.4>)[HP: 65.0134] hit by Infected into Torso(1) for 8.5 damage (MeleeInfectedLong)
+22:54:15 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.5, 12648, 308.4>) is unconscious
+22:54:20 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.5, 12647.9, 308.4>) is choosing to respawn
+22:54:20 | Player "EXHUME xx" (DEAD) (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5930.5, 12647.9, 308.4>) died. Stats> Water: 4257.67 Energy: 2403.27 Bleed sources: 3
+22:54:23 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5273.1, 13343.0, 279.6>) is connected
+22:57:59 | ##### PlayerList log: 1 players
+22:57:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5075.5, 13112.1, 277.6>)
+22:57:59 | #####
+23:02:59 | ##### PlayerList log: 1 players
+23:02:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5054.8, 13106.2, 275.5>)
+23:02:59 | #####
+23:07:07 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5058.4, 13099.1, 274.5>)[HP: 99.3825] hit by Infected into RightArm(17) for 6.175 damage (MeleeInfected)
+23:07:11 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5061.6, 13101.8, 274.5>)[HP: 91.4867] hit by Infected into Torso(1) for 8.075 damage (MeleeInfectedLong)
+23:07:59 | ##### PlayerList log: 1 players
+23:07:59 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5057.8, 13109.2, 278.3>)
+23:07:59 | #####
+23:08:18 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5064.1, 13106, 274.5>)[HP: 93.1079] hit by FallDamageHealth
+23:10:44 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5062.3, 13085.7, 275.1>) performed EmoteSitA with CommonBrick
+23:10:48 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5062.3, 13085.5, 275.1>) has been disconnected
+00:21:39 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA) is connecting
+00:21:50 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5062.3, 13085.5, 275.1>) is connected
+00:22:40 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5053.2, 13112.6, 274.5>)[HP: 96.2333] hit by FallDamageHealth
+00:22:58 | ##### PlayerList log: 1 players
+00:22:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5069.7, 13130.8, 274.3>)
+00:22:58 | #####
+00:27:58 | ##### PlayerList log: 1 players
+00:27:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5197.1, 12884.7, 274.2>)
+00:27:58 | #####
+00:32:58 | ##### PlayerList log: 1 players
+00:32:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5173.1, 12757.2, 274.4>)
+00:32:58 | #####
+00:37:58 | ##### PlayerList log: 1 players
+00:37:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<5189.3, 12448.5, 280.7>)
+00:37:58 | #####
+00:42:58 | ##### PlayerList log: 1 players
+00:42:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4822.8, 12034.3, 337.3>)
+00:42:58 | #####
+00:43:19 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4868.9, 11993.4, 321.6>)[HP: 99.5895] hit by FallDamageHealth
+00:43:24 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4877.3, 11986.3, 319.9>)[HP: 99.7599] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+00:43:26 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4879.0, 11983.9, 320.1>)[HP: 94.8199] hit by Infected into Torso(1) for 4.94 damage (MeleeInfected)
+00:43:28 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4877.9, 11982.6, 320.4>)[HP: 94.0974] hit by Infected into LeftArm(18) for 8.075 damage (MeleeInfectedLong)
+00:43:31 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4879.7, 11979.2, 320.7>)[HP: 94.1823] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+00:43:32 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4881.4, 11977.1, 320.9>)[HP: 94.1823] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+00:44:57 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4845.6, 11984.7, 332.2>)[HP: 96.4478] hit by FallDamageHealth
+00:45:18 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4886.5, 11957, 322.0>)[HP: 97.1361] hit by Infected into LeftArm(18) for 0 damage (Dummy_Light)
+00:45:20 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4888.3, 11955.5, 321.8>)[HP: 95.2236] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+00:45:21 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4888.5, 11955.3, 321.8>)[HP: 90.37] hit by Infected into Torso(1) for 4.94 damage (MeleeInfected)
+00:47:58 | ##### PlayerList log: 1 players
+00:47:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4809.7, 11968.6, 334.8>)
+00:47:58 | #####
+00:52:44 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4730, 12039.4, 346.8>)[HP: 99.9834] hit by FallDamageHealth
+00:52:58 | ##### PlayerList log: 1 players
+00:52:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4688.7, 12040.5, 328.5>)
+00:52:58 | #####
+00:53:03 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4673.3, 12037.5, 323.6>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+00:53:09 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4673.5, 12038.2, 323.6>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+00:56:24 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4483.6, 12404.8, 294.6>)[HP: 98.9055] hit by FallDamageHealth
+00:57:58 | ##### PlayerList log: 1 players
+00:57:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4400.8, 12520.1, 296.8>)
+00:57:58 | #####
+01:02:58 | ##### PlayerList log: 1 players
+01:02:58 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4284.3, 12582.4, 308.8>)
+01:02:58 | #####
+01:04:14 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4268.1, 12565.3, 304.3>)[HP: 95.8754] hit by FallDamageHealth
+01:04:45 | Player "EXHUME xx" (id=70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA pos=<4269.8, 12537.2, 304.6>) has been disconnected

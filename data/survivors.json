@@ -589,6 +589,21 @@
       "bytes": 124,
       "end": "2026-12-13T17:02:52",
       "start": "2026-12-13T17:02:52"
+    },
+    "DayZServer_X1_x64_2026-12-13_19-02-12.ADM": {
+      "bytes": 17836,
+      "end": "2026-12-14T01:04:45",
+      "start": "2026-12-13T19:02:12"
+    },
+    "DayZServer_X1_x64_2026-12-14_01-06-15.ADM": {
+      "bytes": 124,
+      "end": "2026-12-14T01:06:15",
+      "start": "2026-12-14T01:06:15"
+    },
+    "DayZServer_X1_x64_2026-12-14_05-05-30.ADM": {
+      "bytes": 124,
+      "end": "2026-12-14T05:05:30",
+      "start": "2026-12-14T05:05:30"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -631,6 +646,20 @@
       "name": "Lokimotive76",
       "resets": [],
       "since": "2026-12-04T21:59:23"
+    },
+    "0625C46E6BB5619A5E01F368E2738FD20A928250": {
+      "alive_seconds": 1499,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5883.8,
+        12535.5,
+        302.9
+      ],
+      "last_seen": "2026-12-13T20:26:33",
+      "name": "MadDragon79",
+      "resets": [],
+      "since": "2026-12-13T20:00:32"
     },
     "3964031D67CDD6E6FA9B33FC3B41297711C41BD3": {
       "alive_seconds": 333,
@@ -675,18 +704,25 @@
       "since": "2026-11-30T16:15:47"
     },
     "70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA": {
-      "alive_seconds": 7200,
+      "alive_seconds": 3563,
       "clean_logout": true,
-      "deaths": [],
-      "last_pos": [
-        5781.5,
-        12711.3,
-        307.6
+      "deaths": [
+        {
+          "alive_seconds": 8150,
+          "at": "2026-12-13T22:54:20",
+          "cause": "died",
+          "name": "EXHUME xx"
+        }
       ],
-      "last_seen": "2026-12-07T23:32:25",
+      "last_pos": [
+        4269.8,
+        12537.2,
+        304.6
+      ],
+      "last_seen": "2026-12-14T01:04:45",
       "name": "EXHUME xx",
       "resets": [],
-      "since": "2026-12-07T21:30:20"
+      "since": "2026-12-13T22:54:20"
     },
     "784E0944FFA10F20555F932723006D7924930337": {
       "alive_seconds": 12,
