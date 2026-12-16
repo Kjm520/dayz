@@ -634,6 +634,26 @@
       "bytes": 124,
       "end": "2026-12-15T05:05:20",
       "start": "2026-12-15T05:05:20"
+    },
+    "DayZServer_X1_x64_2026-12-15_09-10-49.ADM": {
+      "bytes": 124,
+      "end": "2026-12-15T09:10:49",
+      "start": "2026-12-15T09:10:49"
+    },
+    "DayZServer_X1_x64_2026-12-15_13-02-19.ADM": {
+      "bytes": 3293,
+      "end": "2026-12-15T15:12:20",
+      "start": "2026-12-15T13:02:19"
+    },
+    "DayZServer_X1_x64_2026-12-15_17-03-00.ADM": {
+      "bytes": 124,
+      "end": "2026-12-15T17:03:00",
+      "start": "2026-12-15T17:03:00"
+    },
+    "DayZServer_X1_x64_2026-12-15_19-02-05.ADM": {
+      "bytes": 795,
+      "end": "2026-12-15T21:45:25",
+      "start": "2026-12-15T19:02:05"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -704,6 +724,20 @@
       "name": "MadDragon79",
       "resets": [],
       "since": "2026-12-13T20:00:32"
+    },
+    "24339E895813F8C14699725399EDC6153549B2A7": {
+      "alive_seconds": 945,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        9762.1,
+        11981.7,
+        206.5
+      ],
+      "last_seen": "2026-12-15T15:12:20",
+      "name": "HAMMER2726",
+      "resets": [],
+      "since": "2026-12-15T14:56:23"
     },
     "3964031D67CDD6E6FA9B33FC3B41297711C41BD3": {
       "alive_seconds": 333,
@@ -987,15 +1021,15 @@
       "since": "2026-12-05T12:13:55"
     },
     "EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06": {
-      "alive_seconds": 264,
+      "alive_seconds": 515,
       "clean_logout": true,
       "deaths": [],
       "last_pos": [
-        5063.6,
-        13083.5,
-        275.1
+        5643.9,
+        12752.6,
+        297.5
       ],
-      "last_seen": "2026-12-06T13:28:36",
+      "last_seen": "2026-12-15T21:45:25",
       "name": "ReverendFox3005",
       "resets": [],
       "since": "2026-12-06T08:28:31"

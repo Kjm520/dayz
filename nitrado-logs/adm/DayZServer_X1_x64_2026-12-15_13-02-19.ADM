@@ -1,0 +1,29 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-15 at 13:02:19
+14:56:23 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7) is connecting
+14:56:35 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9511.0, 12137.3, 223.1>) is connected
+14:58:06 | ##### PlayerList log: 1 players
+14:58:06 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9521.0, 12136.6, 223.1>)
+14:58:06 | #####
+15:00:17 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9518.7, 12077, 217.2>)[HP: 98.9] hit by Infected into LeftArm(18) for 11 damage (MeleeSoldierInfectedLong)
+15:00:46 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9528.9, 12093.9, 216.9>)[HP: 99.8019] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+15:03:02 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9652.9, 12319.4, 238.7>)[HP: 98.0875] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+15:03:05 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9655.0, 12320.8, 238.7>)[HP: 97.5281] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+15:03:06 | ##### PlayerList log: 1 players
+15:03:06 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9654.9, 12320.8, 238.7>)
+15:03:06 | #####
+15:08:06 | ##### PlayerList log: 1 players
+15:08:06 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9941.5, 12130.4, 215.2>)
+15:08:06 | #####
+15:10:58 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9887.8, 12055, 208.4>)[HP: 93.2] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+15:11:02 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9886.5, 12062.4, 208.8>)[HP: 93.3801] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+15:11:04 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9884.9, 12059.4, 208.5>)[HP: 92.0075] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+15:11:06 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9885.8, 12060, 208.5>)[HP: 86.8075] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+15:11:08 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9885.6, 12059.7, 208.5>)[HP: 86.8978] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+15:11:13 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9886.8, 12059.7, 208.5>)[HP: 86.4284] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+15:11:16 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9889.3, 12061.1, 208.6>)[HP: 85.0559] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+15:12:11 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9766.9, 11985.1, 206.2>)[HP: 84.7673] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+15:12:17 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9761.9, 11981.9, 206.4>) performed EmoteSitA with DeadFox
+15:12:20 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9762.1, 11981.7, 206.5>) has been disconnected
