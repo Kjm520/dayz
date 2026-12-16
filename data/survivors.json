@@ -654,6 +654,21 @@
       "bytes": 795,
       "end": "2026-12-15T21:45:25",
       "start": "2026-12-15T19:02:05"
+    },
+    "DayZServer_X1_x64_2026-12-16_01-05-57.ADM": {
+      "bytes": 124,
+      "end": "2026-12-16T01:05:57",
+      "start": "2026-12-16T01:05:57"
+    },
+    "DayZServer_X1_x64_2026-12-16_05-04-49.ADM": {
+      "bytes": 764,
+      "end": "2026-12-16T05:18:40",
+      "start": "2026-12-16T05:04:49"
+    },
+    "DayZServer_X1_x64_2026-12-16_09-11-02.ADM": {
+      "bytes": 124,
+      "end": "2026-12-16T09:11:02",
+      "start": "2026-12-16T09:11:02"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -724,6 +739,20 @@
       "name": "MadDragon79",
       "resets": [],
       "since": "2026-12-13T20:00:32"
+    },
+    "1D4E9F2A2D0E169B41F1E5B426BE69580B13E78A": {
+      "alive_seconds": 290,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        8324.1,
+        13255.7,
+        296.2
+      ],
+      "last_seen": "2026-12-16T05:18:40",
+      "name": "Derminator 2",
+      "resets": [],
+      "since": "2026-12-16T05:13:38"
     },
     "24339E895813F8C14699725399EDC6153549B2A7": {
       "alive_seconds": 945,
