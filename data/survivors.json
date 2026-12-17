@@ -704,6 +704,11 @@
       "bytes": 124,
       "end": "2026-12-17T13:02:16",
       "start": "2026-12-17T13:02:16"
+    },
+    "DayZServer_X1_x64_2026-12-17_17-02-54.ADM": {
+      "bytes": 4899,
+      "end": "2026-12-17T17:57:04",
+      "start": "2026-12-17T17:02:54"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -748,15 +753,15 @@
       "since": "2026-12-04T21:59:23"
     },
     "03C0C7669E6A939423F4112ECBCC5CD6149CB72D": {
-      "alive_seconds": 10288,
+      "alive_seconds": 12421,
       "clean_logout": true,
       "deaths": [],
       "last_pos": [
-        4019.4,
-        9503.5,
-        350.3
+        6812.6,
+        7506.8,
+        246.4
       ],
-      "last_seen": "2026-12-14T15:56:19",
+      "last_seen": "2026-12-17T17:57:04",
       "name": "WarBucks5443",
       "resets": [],
       "since": "2026-12-14T13:04:37"

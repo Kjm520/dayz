@@ -1,0 +1,47 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-17 at 17:02:54
+17:21:18 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D) is connecting
+17:21:31 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<4019.4, 9503.5, 350.3>) is connected
+17:23:40 | ##### PlayerList log: 1 players
+17:23:40 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<3985.8, 9470.6, 351.2>)
+17:23:40 | #####
+17:28:40 | ##### PlayerList log: 1 players
+17:28:40 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<4465.6, 7890.3, 342.0>)
+17:28:40 | #####
+17:33:40 | ##### PlayerList log: 1 players
+17:33:40 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6776.6, 7458.7, 246.2>)
+17:33:40 | #####
+17:37:45 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6841.4, 7444.3, 247.3>)[HP: 99.35] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+17:38:40 | ##### PlayerList log: 1 players
+17:38:40 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6821.1, 7432.8, 247.3>)
+17:38:40 | #####
+17:42:05 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6925.2, 7399.3, 251.9>)Built rubble_rubble1 on  with Pickaxe
+17:42:16 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6926.8, 7399.7, 251.6>)Built rubble_rubble2 on  with Pickaxe
+17:43:40 | ##### PlayerList log: 1 players
+17:43:40 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6923.0, 7400.6, 251.8>)
+17:43:40 | #####
+17:45:20 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6954.0, 7407.6, 253.7>) placed Canopy Tent<PartyTent>
+17:45:36 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6955.4, 7403.9, 253.2>)[HP: 100] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+17:48:09 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6954.2, 7401.3, 253.0>)[HP: 100] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+17:48:10 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6952.4, 7399.6, 252.9>)[HP: 100] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+17:48:40 | ##### PlayerList log: 1 players
+17:48:40 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6888.0, 7413.5, 248.1>)
+17:48:40 | #####
+17:50:17 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6884.3, 7492.2, 247.4>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+17:50:18 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6885.9, 7494.4, 247.5>)[HP: 100] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+17:50:20 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6886.5, 7493.4, 247.5>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+17:50:20 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6887.0, 7493.7, 247.5>)[HP: 100] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+17:50:22 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6887.5, 7493.7, 247.5>)[HP: 98.1937] hit by Infected into RightLeg(3) for 7.225 damage (MeleeInfectedLong)
+17:50:23 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6887.6, 7493.3, 247.5>)[HP: 91.3937] hit by Infected into Torso(1) for 6.8 damage (MeleeInfectedLong)
+17:50:27 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6885.9, 7492.2, 247.5>)[HP: 90.9243] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+17:50:28 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6885.9, 7492.7, 247.5>)[HP: 90.9243] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+17:50:30 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6886.0, 7493.2, 247.5>)[HP: 85.8146] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+17:53:40 | ##### PlayerList log: 1 players
+17:53:40 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6823.6, 7476.4, 247.3>)
+17:53:40 | #####
+17:54:45 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6830.1, 7504.3, 246.9>)[HP: 92.0101] hit by Infected into RightLeg(3) for 5.525 damage (MeleeInfected)
+17:55:28 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6881.9, 7501.7, 247.4>)[HP: 91.5566] hit by Infected into RightLeg(3) for 7.225 damage (MeleeSoldierInfected)
+17:57:01 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6812.4, 7506.6, 246.4>) performed EmoteSitA
+17:57:04 | Player "WarBucks5443" (id=03C0C7669E6A939423F4112ECBCC5CD6149CB72D pos=<6812.6, 7506.8, 246.4>) has been disconnected
