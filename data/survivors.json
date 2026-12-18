@@ -709,6 +709,11 @@
       "bytes": 4899,
       "end": "2026-12-17T17:57:04",
       "start": "2026-12-17T17:02:54"
+    },
+    "DayZServer_X1_x64_2026-12-17_19-01-59.ADM": {
+      "bytes": 764,
+      "end": "2026-12-17T19:57:38",
+      "start": "2026-12-17T19:01:59"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -821,6 +826,20 @@
       "name": "KingSioux82",
       "resets": [],
       "since": "2026-12-06T18:15:29"
+    },
+    "4525C9E957B09827A3FA3691AA38F8BF56ABE461": {
+      "alive_seconds": 459,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        7376.7,
+        13281.5,
+        302.0
+      ],
+      "last_seen": "2026-12-17T19:57:38",
+      "name": "bigpoppa1870",
+      "resets": [],
+      "since": "2026-12-17T19:49:46"
     },
     "62C07C2EC81C623CC3FC982133F6136829199C9D": {
       "alive_seconds": 6651,
