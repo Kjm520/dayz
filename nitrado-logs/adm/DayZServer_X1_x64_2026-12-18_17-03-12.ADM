@@ -1,0 +1,48 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-18 at 17:03:12
+17:06:25 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461) is connecting
+17:06:36 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7361.0, 13216.3, 297.5>) is connected
+17:08:59 | ##### PlayerList log: 1 players
+17:08:59 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7337.7, 13184.6, 296.8>)
+17:08:59 | #####
+17:11:57 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7263.8, 13181.8, 297.3>) performed EmoteSitA with Izh18
+17:12:00 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7264.0, 13181.6, 297.3>) has been disconnected
+17:12:08 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461) is connecting
+17:12:17 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7264.0, 13181.6, 297.3>) is connected
+17:12:37 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7259.7, 13182.2, 295.5>)[HP: 99.35] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+17:12:40 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7251.6, 13177.8, 295.1>)[HP: 98.7902] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+17:12:46 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7239.8, 13171.1, 294.1>)[HP: 97.5069] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+17:13:59 | ##### PlayerList log: 1 players
+17:13:59 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7203.2, 13105.9, 285.7>)
+17:13:59 | #####
+17:17:57 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7204.7, 13090.8, 289.5>) performed EmoteSitA
+17:18:00 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7204.9, 13090.7, 289.6>) has been disconnected
+17:19:30 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461) is connecting
+17:19:38 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7204.9, 13090.7, 289.6>) is connected
+17:19:53 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7205.6, 13092.6, 286.0>)[HP: 98.6218] hit by FallDamageHealth
+17:20:54 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<7077.1, 12965.7, 260.4>)[HP: 98.6382] hit by FallDamageHealth
+17:23:59 | ##### PlayerList log: 1 players
+17:23:59 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6847.3, 12839, 249.8>)
+17:23:59 | #####
+17:26:44 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6619.8, 12817.7, 263.0>) performed EmoteSitA
+17:26:47 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6620.1, 12817.7, 263.1>) has been disconnected
+17:27:57 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461) is connecting
+17:28:06 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6620.1, 12817.7, 263.1>) is connected
+17:28:14 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6618.3, 12819.8, 259.2>)[HP: 97.6551] hit by FallDamageHealth
+17:28:59 | ##### PlayerList log: 1 players
+17:28:59 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6606.1, 12831.2, 259.8>)
+17:28:59 | #####
+17:33:59 | ##### PlayerList log: 1 players
+17:33:59 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6575.3, 12899, 259.2>)
+17:33:59 | #####
+17:38:59 | ##### PlayerList log: 1 players
+17:38:59 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<6442.7, 13065.4, 258.0>)
+17:38:59 | #####
+17:43:59 | ##### PlayerList log: 1 players
+17:43:59 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<5961.0, 13105.3, 282.5>)
+17:43:59 | #####
+17:44:53 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<5897.1, 13148.5, 284.5>)[HP: 99.35] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+17:47:17 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<5923.1, 13144.1, 284.8>) performed EmoteSitA
+17:47:21 | Player "bigpoppa1870" (id=4525C9E957B09827A3FA3691AA38F8BF56ABE461 pos=<5923.2, 13144.3, 284.9>) has been disconnected
