@@ -1,0 +1,16 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-19 at 13:02:05
+15:03:59 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7) is connecting
+15:04:13 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9762.1, 11981.7, 206.5>) is connected
+15:07:49 | ##### PlayerList log: 1 players
+15:07:49 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9737.5, 11967.3, 205.5>)
+15:07:49 | #####
+15:12:49 | ##### PlayerList log: 1 players
+15:12:49 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9669.7, 11674.8, 197.1>)
+15:12:49 | #####
+15:13:13 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9692.5, 11658, 196.5>)[HP: 99.35] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+15:13:22 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9739.6, 11653.1, 197.6>)[HP: 94.4178] hit by Infected into Torso(1) for 5.2 damage (MeleeInfected)
+15:16:41 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9640.9, 11629.6, 195.7>) performed EmoteSitA
+15:16:44 | Player "HAMMER2726" (id=24339E895813F8C14699725399EDC6153549B2A7 pos=<9640.9, 11629.6, 195.7>) has been disconnected
