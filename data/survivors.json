@@ -1006,9 +1006,14 @@
       "start": "2026-12-27T09:11:02"
     },
     "DayZServer_X1_x64_2026-12-27_13-02-06.ADM": {
-      "bytes": 124,
-      "end": "2026-12-27T13:02:06",
+      "bytes": 455,
+      "end": "2026-12-27T14:05:13",
       "start": "2026-12-27T13:02:06"
+    },
+    "DayZServer_X1_x64_2026-12-27_17-03-13.ADM": {
+      "bytes": 124,
+      "end": "2026-12-27T17:03:13",
+      "start": "2026-12-27T17:03:13"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -1121,6 +1126,20 @@
       "name": "KingSioux82",
       "resets": [],
       "since": "2026-12-06T18:15:29"
+    },
+    "39655DCEC809508BB7CE915188E9FDC7D09C20EA": {
+      "alive_seconds": 0,
+      "clean_logout": false,
+      "deaths": [],
+      "last_pos": [
+        -3.4028234663852886e+38,
+        -3.4028234663852886e+38,
+        -3.4028234663852886e+38
+      ],
+      "last_seen": "2026-12-27T14:05:13",
+      "name": "ALBA cohan86",
+      "resets": [],
+      "since": "2026-12-27T14:05:12"
     },
     "4525C9E957B09827A3FA3691AA38F8BF56ABE461": {
       "alive_seconds": 2892,
