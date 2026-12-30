@@ -1089,6 +1089,21 @@
       "bytes": 124,
       "end": "2026-12-30T05:05:06",
       "start": "2026-12-30T05:05:06"
+    },
+    "DayZServer_X1_x64_2026-12-30_09-10-57.ADM": {
+      "bytes": 124,
+      "end": "2026-12-30T09:10:57",
+      "start": "2026-12-30T09:10:57"
+    },
+    "DayZServer_X1_x64_2026-12-30_13-02-04.ADM": {
+      "bytes": 124,
+      "end": "2026-12-30T13:02:04",
+      "start": "2026-12-30T13:02:04"
+    },
+    "DayZServer_X1_x64_2026-12-30_17-02-53.ADM": {
+      "bytes": 5383,
+      "end": "2026-12-30T18:41:10",
+      "start": "2026-12-30T17:02:53"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -1496,6 +1511,20 @@
       "name": "loneRonin882282",
       "resets": [],
       "since": "2026-12-05T12:13:55"
+    },
+    "E9480F81A852AB4417701DC3FDB0426EBCBE9E6D": {
+      "alive_seconds": 2145,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        4829.3,
+        11753.2,
+        293.9
+      ],
+      "last_seen": "2026-12-30T18:41:10",
+      "name": "TooaaRights",
+      "resets": [],
+      "since": "2026-12-30T18:04:54"
     },
     "EFD0F586007BC18B498ED1E7F70AA28E9B2E3D06": {
       "alive_seconds": 515,

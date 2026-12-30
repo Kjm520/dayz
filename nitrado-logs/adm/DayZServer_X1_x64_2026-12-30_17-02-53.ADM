@@ -1,0 +1,49 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-30 at 17:02:53
+18:04:54 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D) is connecting
+18:05:25 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<5273.1, 13343.0, 279.6>) is connected
+18:08:41 | ##### PlayerList log: 1 players
+18:08:41 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<5676.3, 12935.1, 301.9>)
+18:08:41 | #####
+18:13:41 | ##### PlayerList log: 1 players
+18:13:41 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<5709.2, 12763.8, 303.1>)
+18:13:41 | #####
+18:17:58 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<5673.9, 12702.3, 302.0>)[HP: 100] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+18:18:41 | ##### PlayerList log: 1 players
+18:18:41 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<5603.1, 12670.1, 293.3>)
+18:18:41 | #####
+18:23:41 | ##### PlayerList log: 1 players
+18:23:41 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<5059.2, 12248.2, 277.3>)
+18:23:41 | #####
+18:28:41 | ##### PlayerList log: 1 players
+18:28:41 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4794.8, 11970.5, 335.8>)
+18:28:41 | #####
+18:33:41 | ##### PlayerList log: 1 players
+18:33:41 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4852.8, 12001.4, 330.9>)
+18:33:41 | #####
+18:36:12 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4831.9, 11794.2, 298.5>)[HP: 100] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+18:36:13 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4831.0, 11791.3, 296.8>)[HP: 100] hit by Infected into RightLeg(3) for 0 damage (Dummy_Light)
+18:36:24 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4841.1, 11767.1, 295.7>)[HP: 99.35] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+18:36:27 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4839.2, 11755.7, 293.9>)[HP: 98.6805] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+18:36:29 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4839.1, 11754.2, 293.9>)[HP: 96.768] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+18:36:29 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4838.3, 11754, 293.9>)[HP: 96.768] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+18:36:30 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4837.3, 11755.7, 293.9>)[HP: 90.3582] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+18:36:31 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4837.8, 11757, 293.9>)[HP: 89.7082] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+18:36:34 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4834.6, 11767.4, 293.9>)[HP: 89.7982] hit by Infected into LeftLeg(8) for 0 damage (Dummy_Light)
+18:36:40 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4832.8, 11772.9, 293.9>)[HP: 89.9784] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+18:36:43 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4836.3, 11776.4, 293.9>)[HP: 90.0684] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+18:36:44 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4839.4, 11777, 293.9>)[HP: 90.0684] hit by Infected into RightArm(17) for 0 damage (Dummy_Light)
+18:36:45 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4841.7, 11776.8, 293.9>)[HP: 89.2184] hit by Infected into RightArm(17) for 8.5 damage (MeleeInfectedLong)
+18:36:48 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4838.9, 11777.3, 293.9>)[HP: 87.3959] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+18:36:49 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4837.8, 11777.9, 293.9>)[HP: 86.0224] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+18:36:51 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4840.5, 11778.2, 293.9>)[HP: 84.6481] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+18:36:54 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4835.5, 11778, 293.9>)[HP: 84.7349] hit by Infected into Torso(1) for 0 damage (Dummy_Light)
+18:36:55 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4832.7, 11778.6, 293.9>)[HP: 84.7349] hit by Infected into LeftArm(18) for 0 damage (Dummy_Light)
+18:36:58 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4831.3, 11778.3, 293.9>)[HP: 84.1708] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+18:38:41 | ##### PlayerList log: 1 players
+18:38:41 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4830, 11752.8, 293.9>)
+18:38:41 | #####
+18:41:06 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4829.5, 11753.4, 293.9>) performed EmoteSitA
+18:41:10 | Player "TooaaRights" (id=E9480F81A852AB4417701DC3FDB0426EBCBE9E6D pos=<4829.3, 11753.2, 293.9>) has been disconnected
