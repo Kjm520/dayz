@@ -1,0 +1,48 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-31 at 09:11:05
+09:39:20 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D) is connecting
+09:39:32 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<6173.6, 13490.9, 280.2>) is connected
+09:41:50 | ##### PlayerList log: 1 players
+09:41:50 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<6594.5, 13598.3, 312.8>)
+09:41:50 | #####
+09:42:22 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<6679.9, 13573.7, 320.6>)[HP: 99.35] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+09:43:57 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7009.8, 13307.1, 287.4>)[HP: 99.3623] hit by FallDamageHealth
+09:45:25 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7302.8, 13174.9, 296.0>)[HP: 98.5375] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+09:45:35 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.1, 13161.7, 296.0>)[HP: 98.1585] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+09:45:36 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 96.3363] hit by Infected into RightLeg(3) for 7.65 damage (MeleeInfectedLong)
+09:45:37 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 95.4863] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+09:45:37 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 94.6363] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+09:45:37 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 86.1363] hit by Infected into Torso(1) for 8.5 damage (MeleeInfectedLong)
+09:45:38 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 84.2238] hit by Infected into LeftLeg(8) for 7.65 damage (MeleeInfectedLong)
+09:45:39 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 75.7238] hit by Infected into Torso(1) for 8.5 damage (MeleeInfectedLong)
+09:45:39 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 74.2613] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+09:45:39 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>) is unconscious
+09:45:39 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 73.7016] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+09:45:40 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 73.0516] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+09:45:40 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7358.4, 13161.4, 295.6>)[HP: 66.5516] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+09:46:31 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7360.4, 13162.9, 295.5>) regained consciousness
+09:46:41 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7364.5, 13163.6, 295.6>)[HP: 67.2819] hit by Infected into LeftArm(18) for 8.5 damage (MeleeInfectedLong)
+09:46:44 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7364.8, 13156.4, 295.2>)[HP: 66.6996] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+09:46:48 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7362.4, 13164.8, 295.6>)[HP: 66.1817] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+09:46:50 | ##### PlayerList log: 1 players
+09:46:50 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7362.5, 13164.8, 295.6>)
+09:46:50 | #####
+09:46:56 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7367.3, 13161.7, 295.6>)[HP: 64.847] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+09:46:59 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7368.5, 13174.3, 295.7>)[HP: 58.4091] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+09:47:05 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7363.4, 13185.7, 296.8>)[HP: 57.0678] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+09:47:06 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7365.0, 13187.3, 295.8>)[HP: 56.4178] hit by Infected into RightArm(17) for 6.5 damage (MeleeInfected)
+09:47:09 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7363.9, 13189.1, 295.9>)[HP: 49.977] hit by Infected into Torso(1) for 6.5 damage (MeleeInfected)
+09:47:09 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7364.2, 13188.8, 296.8>)[HP: 48.5724] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+09:47:10 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7365.8, 13190.9, 295.9>)[HP: 40.0724] hit by Infected into Torso(1) for 8.5 damage (MeleeInfectedLong)
+09:47:10 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7365.7, 13191.4, 295.9>)[HP: 38.6099] hit by Infected into LeftLeg(8) for 5.85 damage (MeleeInfected)
+09:47:14 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7364.5, 13189.1, 296.7>)[HP: 37.2025] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+09:47:14 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7365.7, 13189.6, 295.9>)[HP: 36.5525] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+09:47:15 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7363.7, 13191.6, 295.9>)[HP: 35.1417] hit by Infected into RightLeg(3) for 5.85 damage (MeleeInfected)
+09:47:15 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7362.5, 13191.2, 296.2>)[HP: 34.4917] hit by Infected into LeftArm(18) for 6.5 damage (MeleeInfected)
+09:47:16 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7361.7, 13190.3, 295.9>) is unconscious
+09:48:11 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7363.7, 13190.4, 295.9>) regained consciousness
+09:48:24 | Player "ManMarAlva88" (DEAD) (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7364.1, 13170.9, 295.7>) died. Stats> Water: 646.805 Energy: 651.27 Bleed sources: 3
+09:48:24 | Player "ManMarAlva88" (DEAD) (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7364.1, 13170.9, 295.7>) bled out
+09:48:29 | Player "ManMarAlva88" (id=6AE7937B14414E9B6012C9D449F25F402C80977D pos=<7364.7, 13171.1, 295.7>) has been disconnected

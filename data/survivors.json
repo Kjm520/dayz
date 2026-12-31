@@ -1114,6 +1114,16 @@
       "bytes": 124,
       "end": "2026-12-31T01:06:07",
       "start": "2026-12-31T01:06:07"
+    },
+    "DayZServer_X1_x64_2026-12-31_05-04-55.ADM": {
+      "bytes": 124,
+      "end": "2026-12-31T05:04:55",
+      "start": "2026-12-31T05:04:55"
+    },
+    "DayZServer_X1_x64_2026-12-31_09-11-05.ADM": {
+      "bytes": 6956,
+      "end": "2026-12-31T09:48:29",
+      "start": "2026-12-31T09:11:05"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -1282,6 +1292,33 @@
       "name": "CoS Shadow",
       "resets": [],
       "since": "2026-11-30T16:15:47"
+    },
+    "6AE7937B14414E9B6012C9D449F25F402C80977D": {
+      "alive_seconds": 5,
+      "clean_logout": true,
+      "deaths": [
+        {
+          "alive_seconds": 532,
+          "at": "2026-12-31T09:48:24",
+          "cause": "died",
+          "name": "ManMarAlva88"
+        },
+        {
+          "alive_seconds": 0,
+          "at": "2026-12-31T09:48:24",
+          "cause": "bled out",
+          "name": "ManMarAlva88"
+        }
+      ],
+      "last_pos": [
+        7364.7,
+        13171.1,
+        295.7
+      ],
+      "last_seen": "2026-12-31T09:48:29",
+      "name": "ManMarAlva88",
+      "resets": [],
+      "since": "2026-12-31T09:48:24"
     },
     "70D227B8F172BF88FB69D9D5A65E4D4ED2CAF1AA": {
       "alive_seconds": 3563,
