@@ -1144,6 +1144,16 @@
       "bytes": 124,
       "end": "2027-01-01T01:06:06",
       "start": "2027-01-01T01:06:06"
+    },
+    "DayZServer_X1_x64_2027-01-01_05-05-06.ADM": {
+      "bytes": 594,
+      "end": "2027-01-01T07:05:28",
+      "start": "2027-01-01T05:05:06"
+    },
+    "DayZServer_X1_x64_2027-01-01_09-11-15.ADM": {
+      "bytes": 124,
+      "end": "2027-01-01T09:11:15",
+      "start": "2027-01-01T09:11:15"
     }
   },
   "mission": "dayzOffline.nasdara",
@@ -1578,6 +1588,20 @@
       "name": "loneRonin882282",
       "resets": [],
       "since": "2026-12-05T12:13:55"
+    },
+    "CED66D6FE3E1AA0F41978A4D93F5D0F85A1572C6": {
+      "alive_seconds": 54,
+      "clean_logout": true,
+      "deaths": [],
+      "last_pos": [
+        5616.0,
+        13719.9,
+        284.0
+      ],
+      "last_seen": "2027-01-01T07:05:28",
+      "name": "Darkface2021",
+      "resets": [],
+      "since": "2027-01-01T07:04:22"
     },
     "E9480F81A852AB4417701DC3FDB0426EBCBE9E6D": {
       "alive_seconds": 2145,
